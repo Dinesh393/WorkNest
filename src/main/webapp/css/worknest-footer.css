@@ -123,7 +123,7 @@ body > footer.worknest-footer.worknest-footer--dashboard .worknest-footer__wordm
     text-decoration: none;
 }
 
-body > footer.worknest-footer.worknest-footer--dashboard .worknest-footer__period { color: var(--client-warm-accent, #f1bc7e); }
+body > footer.worknest-footer.worknest-footer--dashboard .worknest-footer__period { color: var(--client-warm-accent, #D97706); }
 
 body > footer.worknest-footer.worknest-footer--dashboard .worknest-footer__brand p {
     max-width: 36ch;
@@ -138,10 +138,10 @@ body > footer.worknest-footer.worknest-footer--dashboard .worknest-footer__badge
     min-height: 32px;
     align-items: center;
     padding: 0 13px;
-    border: 1px solid var(--client-accent-border, #2d345a);
+    border: 1px solid var(--client-accent-border, #BFDBFE);
     border-radius: 999px;
     background-color: var(--color-accent-soft);
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
     font-size: .78rem;
     font-weight: 650;
 }
@@ -193,7 +193,7 @@ body > footer.worknest-footer.worknest-footer--dashboard .worknest-footer__group
 body > footer.worknest-footer.worknest-footer--dashboard .worknest-footer__group > a:not(.worknest-footer__cta):hover,
 body > footer.worknest-footer.worknest-footer--dashboard .worknest-footer__group > a:not(.worknest-footer__cta):focus-visible {
     background-color: var(--color-accent-soft);
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
 }
 
 body > footer.worknest-footer.worknest-footer--dashboard .worknest-footer__group > a:not(.worknest-footer__cta):hover::after,
@@ -271,7 +271,7 @@ body > footer.worknest-footer.worknest-footer--dashboard .worknest-footer__legal
 }
 
 body > footer.worknest-footer.worknest-footer--dashboard .worknest-footer__legal a:hover {
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
     text-decoration: underline;
     text-decoration-color: var(--client-warm-accent, #D97706);
     text-decoration-thickness: 2px;
@@ -305,9 +305,9 @@ body > footer.worknest-footer.worknest-footer--dashboard .worknest-footer__legal
 .worknest-back-to-top.is-visible { opacity: 1; pointer-events: auto; transform: none; }
 
 .worknest-back-to-top:hover {
-    border-color: var(--client-accent-border, #2d345a);
+    border-color: var(--client-accent-border, #BFDBFE);
     background-color: var(--color-accent-soft);
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
 }
 
 .worknest-back-to-top:focus-visible {

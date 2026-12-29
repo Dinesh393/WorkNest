@@ -1,19 +1,19 @@
 /* WorkNest legal and help pages: same palette, type and header as the home, login and client pages. */
-:root { --legal-canvas: #141728; }
+:root { --legal-canvas: #F8FAFC; }
 html { background-color: var(--legal-canvas); }
 
 body.legal-body {
     --color-page: var(--legal-canvas);
-    --color-surface: #131625;
-    --color-surface-muted: #15182a;
-    --color-ink: #d0d4e8;
-    --color-ink-soft: #b0b6d9;
-    --color-ink-muted: #8690c5;
-    --color-border: #2b3155;
-    --color-accent: #3012e3;
-    --color-accent-hover: #2d11d4;
-    --color-accent-soft: #151829;
-    --color-focus: #3012e3;
+    --color-surface: #FFFFFF;
+    --color-surface-muted: #F1F5F9;
+    --color-ink: #0F172A;
+    --color-ink-soft: #334155;
+    --color-ink-muted: #64748B;
+    --color-border: #E2E8F0;
+    --color-accent: #1D4ED8;
+    --color-accent-hover: #1E40AF;
+    --color-accent-soft: #EFF6FF;
+    --color-focus: #1D4ED8;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
@@ -22,7 +22,7 @@ body.legal-body {
     font-family: var(--font-body);
 }
 
-body.legal-body :is(a, button):focus-visible { outline: 3px solid rgba(48, 18, 227, 0.32); outline-offset: 3px; }
+body.legal-body :is(a, button):focus-visible { outline: 3px solid rgba(29, 78, 216, .32); outline-offset: 3px; }
 
 /* Header: matches the login and dashboard header. */
 .legal-header {
@@ -50,7 +50,7 @@ body.legal-body :is(a, button):focus-visible { outline: 3px solid rgba(48, 18, 2
     letter-spacing: -.07em;
     line-height: 1;
 }
-.legal-header .wordmark__period { color: #f1bc7e; }
+.legal-header .wordmark__period { color: #D97706; }
 .legal-header__actions { display: flex; align-items: center; gap: 12px; }
 .legal-header__link {
     display: inline-flex;
@@ -63,8 +63,8 @@ body.legal-body :is(a, button):focus-visible { outline: 3px solid rgba(48, 18, 2
     font-weight: 600;
     transition: color 160ms ease, background-color 160ms ease;
 }
-.legal-header__link:hover { background-color: var(--color-accent-soft); color: var(--wn-accent-text); }
-.legal-header__link[aria-current="page"] { background-color: var(--color-accent-soft); color: var(--wn-accent-text); }
+.legal-header__link:hover { background-color: var(--color-accent-soft); color: var(--color-accent); }
+.legal-header__link[aria-current="page"] { background-color: var(--color-accent-soft); color: var(--color-accent); }
 .legal-header .legal-header__cta {
     display: inline-flex;
     min-height: 46px;
@@ -89,9 +89,9 @@ body.legal-body :is(a, button):focus-visible { outline: 3px solid rgba(48, 18, 2
 
 /* Content. */
 .legal-page { flex: 1 0 auto; width: min(calc(100% - 56px), 880px); margin: 0 auto; padding: 48px 0 24px; }
-.legal-back { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 26px; color: var(--wn-accent-text); font-size: .92rem; font-weight: 650; }
-.legal-back:hover { color: var(--wn-accent-text); }
-.legal-eyebrow { margin: 0 0 10px; color: var(--wn-accent-text); font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.legal-back { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 26px; color: var(--color-accent); font-size: .92rem; font-weight: 650; }
+.legal-back:hover { color: var(--color-accent-hover); }
+.legal-eyebrow { margin: 0 0 10px; color: var(--color-accent); font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
 .legal-page h1 {
     margin: 0 0 14px;
     color: var(--color-ink);
@@ -124,8 +124,8 @@ body.legal-body :is(a, button):focus-visible { outline: 3px solid rgba(48, 18, 2
 .legal-section p, .legal-section li { color: var(--color-ink-soft); line-height: 1.7; }
 .legal-section p { margin: 0; }
 .legal-section ul { margin: 10px 0 0; padding-left: 22px; }
-.legal-section a { color: var(--wn-accent-text); text-decoration: underline; text-underline-offset: 3px; }
-.legal-section a:hover { color: var(--wn-accent-text); }
+.legal-section a { color: var(--color-accent); text-decoration: underline; text-underline-offset: 3px; }
+.legal-section a:hover { color: var(--color-accent-hover); }
 
 /* Footer: same light footer used on the dashboards. */
 body.legal-body > footer.worknest-footer {
@@ -140,7 +140,7 @@ body.legal-body > footer.worknest-footer .worknest-footer__group h2 { color: var
 body.legal-body > footer.worknest-footer .worknest-footer__brand p,
 body.legal-body > footer.worknest-footer .worknest-footer__group a,
 body.legal-body > footer.worknest-footer .worknest-footer__bottom p { color: var(--color-ink-muted); }
-body.legal-body > footer.worknest-footer .worknest-footer__group a:hover { color: var(--wn-accent-text); }
+body.legal-body > footer.worknest-footer .worknest-footer__group a:hover { color: var(--color-accent); }
 body.legal-body > footer.worknest-footer .worknest-footer__group a:focus-visible,
 body.legal-body > footer.worknest-footer .worknest-footer__wordmark:focus-visible { outline-color: var(--color-focus); }
 body.legal-body > footer.worknest-footer .worknest-footer__bottom { border-top-color: var(--color-border); }

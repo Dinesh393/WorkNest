@@ -40,7 +40,7 @@ html body.dashboard-body.freelancer-dashboard :is(.dashboard-welcome h1, .find-w
     line-height: 1.08;
 }
 html body.dashboard-body.freelancer-dashboard :is(.eyebrow, .profile-eyebrow, .details-eyebrow, .proposals-eyebrow) {
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
     font-size: .75rem;
     font-weight: 700;
     letter-spacing: .1em;
@@ -111,7 +111,7 @@ html body.dashboard-body.freelancer-dashboard :is(.button--primary, .primary-but
     color: var(--color-on-accent);
 }
 html body.dashboard-body.freelancer-dashboard :is(.button--secondary, .button--outline, .profile-cancel, .clear-filters-button, .back-link, .back-dashboard-link, .workspace-back, .text-link) {
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
 }
 html body.dashboard-body.freelancer-dashboard :is(.status, .badge, [class*="status"]):not(.workspace-status) { border-color: var(--color-border); }
 html body.dashboard-body.freelancer-dashboard :is(.find-work-page-footer, .dashboard-footer, .profile-footer) { display: none; }
@@ -149,9 +149,9 @@ html body.dashboard-body.freelancer-dashboard :is(.work-project-card__badge, .wo
     color: var(--color-primary);
 }
 html body.dashboard-body.freelancer-dashboard :is(.work-project-card__divider, .workspace-update-history, .workspace-delivery-history) { border-color: var(--color-border); }
-html body.dashboard-body.freelancer-dashboard .workspace-delivery-status--approved { background: #171a2d; color: #8be4b4; }
+html body.dashboard-body.freelancer-dashboard .workspace-delivery-status--approved { background: #E8F5EE; color: #17633A; }
 html body.dashboard-body.freelancer-dashboard .workspace-delivery-status--submitted { background: var(--color-primary-soft); color: var(--color-primary); }
-html body.dashboard-body.freelancer-dashboard .workspace-delivery-status--revision { background: #312a15; color: #f1c97e; }
+html body.dashboard-body.freelancer-dashboard .workspace-delivery-status--revision { background: #FFF4D6; color: #805400; }
 html body.dashboard-body.freelancer-dashboard .invitation-card__actions .accept-invitation { border-color: var(--color-primary); background: var(--color-primary); color: var(--color-on-accent); }
 html body.dashboard-body.freelancer-dashboard .invitation-card__actions .accept-invitation:hover:not(:disabled) { border-color: var(--color-primary-hover); background: var(--color-primary-hover); color: var(--color-on-accent); }
 html body.dashboard-body.freelancer-dashboard .invitation-card__actions button:not(.accept-invitation) { border-color: var(--color-border); background: var(--color-surface); color: var(--color-ink); }
@@ -181,12 +181,12 @@ html body.dashboard-body.freelancer-dashboard .find-work-page :is(.find-work-not
 }
 
 /* Find work: heading block uses the same serif title, blue eyebrow and body text as the other pages. */
-html body.dashboard-body.freelancer-dashboard .find-work-page .eyebrow { margin: 0 0 10px; color: var(--wn-accent-text); font-family: var(--font-body); font-size: .75rem; font-weight: 700; letter-spacing: .1em; }
+html body.dashboard-body.freelancer-dashboard .find-work-page .eyebrow { margin: 0 0 10px; color: var(--color-accent); font-family: var(--font-body); font-size: .75rem; font-weight: 700; letter-spacing: .1em; }
 html body.dashboard-body.freelancer-dashboard .find-work-page h1 { font-family: var(--font-display); font-weight: 400; letter-spacing: -.045em; }
 html body.dashboard-body.freelancer-dashboard .find-work-page .results-heading h2 { font-family: var(--font-display); font-weight: 400; letter-spacing: -.02em; font-size: 1.7rem; }
 html body.dashboard-body.freelancer-dashboard .find-work-page .find-work-intro { color: var(--color-ink-muted); font-family: var(--font-body); letter-spacing: 0; }
-html body.dashboard-body.freelancer-dashboard .find-work-page .back-dashboard-link { font-family: var(--font-body); letter-spacing: 0; color: var(--wn-accent-text); }
-html body.dashboard-body.freelancer-dashboard .find-work-page .back-dashboard-link:hover { color: var(--wn-accent-text); }
+html body.dashboard-body.freelancer-dashboard .find-work-page .back-dashboard-link { font-family: var(--font-body); letter-spacing: 0; color: var(--color-accent); }
+html body.dashboard-body.freelancer-dashboard .find-work-page .back-dashboard-link:hover { color: var(--color-accent-hover); }
 html body.dashboard-body.freelancer-dashboard .find-work-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; font-family: var(--font-body); letter-spacing: 0; }
 
 /* Client organization box, form labels and small headings follow the client page typography. */
@@ -199,7 +199,7 @@ html body.dashboard-body.freelancer-dashboard .workspace-page :is(textarea, inpu
 
 /* Section titles and labels: ink text, not link blue. */
 html body.dashboard-body.freelancer-dashboard :is(.proposals-section-title, .applications-heading, .invitations-heading, [class*="section-title"], [class*="section-heading"]) { color: var(--color-ink); font-family: var(--font-display); font-weight: 400; letter-spacing: -.02em; }
-html body.dashboard-body.freelancer-dashboard :is(.workspace-page, .proposals-page) :is(.workspace-eyebrow, .eyebrow, [class*="eyebrow"]) { color: var(--wn-accent-text); }
+html body.dashboard-body.freelancer-dashboard :is(.workspace-page, .proposals-page) :is(.workspace-eyebrow, .eyebrow, [class*="eyebrow"]) { color: var(--color-accent); }
 
 /* My projects: status line shown as a compact pill, like the badges on the client dashboard. */
 html body.dashboard-body.freelancer-dashboard .workspace-message {
@@ -213,7 +213,7 @@ html body.dashboard-body.freelancer-dashboard .workspace-message {
     border: 1px solid var(--color-primary-border);
     border-radius: 999px;
     background: var(--color-accent-soft);
-    color: var(--wn-accent-text);
+    color: var(--color-accent-hover);
     font-size: .85rem;
     font-weight: 650;
     line-height: 1.4;
@@ -235,16 +235,16 @@ html body.dashboard-body.freelancer-dashboard .client-organization__item:has(a),
 html body.dashboard-body.freelancer-dashboard .client-organization__item:last-child { grid-column: 1 / -1; }
 html body.dashboard-body.freelancer-dashboard .client-organization__item dt { margin: 0; color: var(--color-ink-muted); font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 html body.dashboard-body.freelancer-dashboard .client-organization__item dd { margin: 0; padding: 0; color: var(--color-ink); font-size: .95rem; font-weight: 500; line-height: 1.55; overflow-wrap: anywhere; }
-html body.dashboard-body.freelancer-dashboard .client-organization__item dd a { color: var(--wn-accent-text); text-decoration: underline; text-underline-offset: 3px; }
+html body.dashboard-body.freelancer-dashboard .client-organization__item dd a { color: var(--color-accent); text-decoration: underline; text-underline-offset: 3px; }
 html body.dashboard-body.freelancer-dashboard .client-organization__empty { margin: 4px 0 0; font-size: .9rem; }
 @media (max-width: 560px) { html body.dashboard-body.freelancer-dashboard .client-organization__grid { grid-template-columns: minmax(0, 1fr); } }
 
 /* Freelancer profile: same sidebar + panel layout as the client profile and settings page. */
 html body.dashboard-body.freelancer-dashboard .profile-settings-intro h1 { font-family: var(--font-display); font-weight: 400; letter-spacing: -.035em; }
-html body.dashboard-body.freelancer-dashboard .profile-settings-intro .eyebrow { margin: 0; color: var(--wn-accent-text); font-size: .75rem; font-weight: 700; letter-spacing: .1em; }
+html body.dashboard-body.freelancer-dashboard .profile-settings-intro .eyebrow { margin: 0; color: var(--color-accent); font-size: .75rem; font-weight: 700; letter-spacing: .1em; }
 html body.dashboard-body.freelancer-dashboard .settings-sidebar,
 html body.dashboard-body.freelancer-dashboard .settings-panel { border: 1px solid var(--color-border); border-radius: 14px; background: var(--color-surface); box-shadow: 0 2px 5px rgba(15, 23, 42, .025), 0 12px 28px rgba(15, 23, 42, .045); }
-html body.dashboard-body.freelancer-dashboard .settings-nav__item[aria-current="page"] { border-color: var(--client-accent-border); background: var(--color-accent-soft); color: var(--wn-accent-text); }
+html body.dashboard-body.freelancer-dashboard .settings-nav__item[aria-current="page"] { border-color: var(--client-accent-border); background: var(--color-accent-soft); color: var(--color-accent); }
 html body.dashboard-body.freelancer-dashboard .settings-nav__item--danger { color: var(--color-danger); }
 html body.dashboard-body.freelancer-dashboard .settings-nav__item--danger[aria-current="page"] { border-color: var(--client-danger-border); background: var(--client-danger-soft); color: var(--color-danger); }
 html body.dashboard-body.freelancer-dashboard .settings-panel__heading h2 { font-family: var(--font-display); font-weight: 400; letter-spacing: -.02em; }
@@ -253,7 +253,7 @@ html body.dashboard-body.freelancer-dashboard .settings-block--form { padding-bo
 html body.dashboard-body.freelancer-dashboard .settings-block__title { margin: 0; color: var(--color-ink); font-family: var(--font-body); font-size: 1.05rem; font-weight: 700; letter-spacing: -.01em; }
 html body.dashboard-body.freelancer-dashboard .settings-progress { margin: 0 0 26px; padding: 18px 20px; border: 1px solid var(--client-accent-border); border-radius: 12px; background: var(--color-accent-soft); }
 html body.dashboard-body.freelancer-dashboard .settings-progress .profile-progress-track { background: var(--color-surface); }
-html body.dashboard-body.freelancer-dashboard .settings-progress .profile-progress-head span { color: var(--wn-accent-text); }
+html body.dashboard-body.freelancer-dashboard .settings-progress .profile-progress-head span { color: var(--color-accent); }
 html body.dashboard-body.freelancer-dashboard .settings-panel .profile-field input[readonly] { background: var(--color-surface-muted); color: var(--color-ink-soft); cursor: not-allowed; }
 html body.dashboard-body.freelancer-dashboard .settings-panel .profile-field :is(input, textarea, select) { border-color: var(--client-border-strong); }
 html body.dashboard-body.freelancer-dashboard .settings-panel .profile-field select { width: 100%; min-height: 46px; padding: 11px 13px; border: 1px solid var(--client-border-strong); border-radius: 9px; background: var(--color-surface); color: var(--color-ink); font: inherit; }

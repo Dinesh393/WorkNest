@@ -1,20 +1,20 @@
 body.public-home {
-    --home-primary: #3012e3;
-    --home-primary-hover: #2d11d4;
-    --home-primary-soft: #151829;
-    --home-secondary: #3012e3;
+    --home-primary: #1D4ED8;
+    --home-primary-hover: #1E40AF;
+    --home-primary-soft: #EFF6FF;
+    --home-secondary: #1D4ED8;
     --home-accent: #D97706;
     --home-accent-hover: #B45309;
-    --home-accent-soft: #352f17;
-    --home-page: #141728;
-    --home-surface: #131625;
-    --home-text: #d0d4e8;
-    --home-muted: #8690c5;
-    --home-border: #2b3155;
+    --home-accent-soft: #FEF3C7;
+    --home-page: #F8FAFC;
+    --home-surface: #FFFFFF;
+    --home-text: #0F172A;
+    --home-muted: #64748B;
+    --home-border: #E2E8F0;
     --home-shadow-rgb: 15, 23, 42;
     --color-page: var(--home-page);
     --color-surface: var(--home-surface);
-    --color-surface-muted: #15182a;
+    --color-surface-muted: #F1F5F9;
     --color-ink: var(--home-text);
     --color-ink-soft: var(--home-muted);
     --color-ink-muted: var(--home-muted);
@@ -22,7 +22,7 @@ body.public-home {
     --color-accent: var(--home-primary);
     --color-accent-hover: var(--home-primary-hover);
     --color-accent-soft: var(--home-primary-soft);
-    --color-on-accent: #131625;
+    --color-on-accent: #FFFFFF;
     --color-focus: var(--home-primary);
     background: var(--home-page);
     color: var(--home-text);
@@ -1226,7 +1226,7 @@ body.public-home {
 
 /* Keep the public-page overscroll and logo hover consistent with the auth header. */
 html {
-    background-color: #131625;
+    background-color: #FFFFFF;
 }
 
 .public-home .wordmark:hover,

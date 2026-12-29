@@ -1,39 +1,39 @@
 /* WorkNest refresh, phase 1: shared dashboard visual system and overview pages. */
 body.dashboard-body {
-    --color-page: #141728;
-    --color-surface: #131625;
-    --color-surface-muted: #15182a;
-    --color-ink: #d0d4e8;
-    --color-ink-soft: #a0a8d1;
-    --color-ink-muted: #8690c5;
-    --color-border: #2b3155;
-    --color-accent: #3012e3;
-    --color-accent-hover: #2d11d4;
-    --color-accent-soft: #151829;
-    --color-on-accent: #131625;
-    --color-focus: #3012e3;
+    --color-page: #F8FAFC;
+    --color-surface: #FFFFFF;
+    --color-surface-muted: #F1F5F9;
+    --color-ink: #0F172A;
+    --color-ink-soft: #475569;
+    --color-ink-muted: #64748B;
+    --color-border: #E2E8F0;
+    --color-accent: #1D4ED8;
+    --color-accent-hover: #1E40AF;
+    --color-accent-soft: #EFF6FF;
+    --color-on-accent: #FFFFFF;
+    --color-focus: #1D4ED8;
     --color-success: #286B49;
-    --wn-ink: #d0d4e8;
-    --wn-muted: #8690c5;
-    --wn-border: #2b3155;
-    --wn-paper: #141728;
-    --wn-white: #131625;
-    --wn-purple: #3012e3;
-    --wn-purple-soft: #151829;
+    --wn-ink: #0F172A;
+    --wn-muted: #64748B;
+    --wn-border: #E2E8F0;
+    --wn-paper: #F8FAFC;
+    --wn-white: #FFFFFF;
+    --wn-purple: #1D4ED8;
+    --wn-purple-soft: #EFF6FF;
     --wn-shadow: 0 8px 24px rgba(15, 23, 42, .07);
     background: var(--color-page);
     color: var(--color-ink);
 }
 
 body.dashboard-body.freelancer-dashboard {
-    --color-accent: #3012e3;
-    --color-accent-hover: #2d11d4;
-    --color-accent-soft: #151829;
-    --color-focus: #3012e3;
+    --color-accent: #1D4ED8;
+    --color-accent-hover: #1E40AF;
+    --color-accent-soft: #EFF6FF;
+    --color-focus: #1D4ED8;
 }
 
 .dashboard-body .site-header {
-    background: #131625;
+    background: #FFFFFF;
     border-bottom: 1px solid var(--color-border);
     box-shadow: 0 2px 8px rgba(15, 23, 42, .035);
     backdrop-filter: none;
@@ -52,7 +52,7 @@ body.dashboard-body.freelancer-dashboard {
 }
 
 .dashboard-body .wordmark__period {
-    color: #f1bc7e;
+    color: #D97706;
 }
 
 .dashboard-body .dashboard-nav {
@@ -72,7 +72,7 @@ body.dashboard-body.freelancer-dashboard {
 .dashboard-body .dashboard-nav .site-nav__link:hover,
 .dashboard-body .dashboard-nav .site-nav__link[aria-current="page"] {
     background: var(--color-accent-soft);
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
 }
 
 .dashboard-body .dashboard-nav .site-nav__link:focus-visible {
@@ -126,7 +126,7 @@ body.dashboard-body.freelancer-dashboard {
 }
 
 .dashboard-body .eyebrow {
-    color: #f1aa7e;
+    color: #92400E;
     font-size: .72rem;
     font-weight: 700;
     letter-spacing: .12em;
@@ -152,11 +152,11 @@ body.dashboard-body.freelancer-dashboard {
 }
 
 .dashboard-body .dashboard-stat--attention .dashboard-stat__value {
-    color: #f1aa7e;
+    color: #92400E;
 }
 
 .dashboard-body .project-create-card {
-    border-color: #2d345a;
+    border-color: #BFDBFE;
     border-radius: 11px;
     background: var(--color-accent-soft);
     box-shadow: none;
@@ -198,16 +198,16 @@ body.dashboard-body.freelancer-dashboard {
 .dashboard-body .project-card:hover,
 .dashboard-body .freelancer-active-project:hover,
 .dashboard-body .talent-directory-card:hover {
-    border-color: #2d345a;
+    border-color: #BFDBFE;
     box-shadow: 0 8px 20px rgba(15, 23, 42, .07);
     transform: none;
 }
 
 .dashboard-body .filter-tab[aria-pressed="true"],
 .dashboard-body .filter-tab.is-active {
-    border-color: #2d345a;
+    border-color: #BFDBFE;
     background: var(--color-accent-soft);
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
 }
 
 .dashboard-body .dashboard-footer,

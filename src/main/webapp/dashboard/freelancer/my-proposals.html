@@ -24,8 +24,8 @@
         }
 
         body.dashboard-body {
-            background: #141728;
-            color: #d0d4e8;
+            background: #F8FAFC;
+            color: #0F172A;
         }
 
         /* Shared Freelancer Dashboard header: keep navigation identical on every freelancer page. */
@@ -33,7 +33,7 @@
             position: sticky;
             top: 0;
             z-index: 50;
-            background: rgba(21, 24, 42, 0.94);
+            background: rgba(248, 247, 242, .94);
             border-bottom: 1px solid var(--wn-border);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
@@ -72,7 +72,7 @@
             text-decoration: none;
             transition: color .18s ease, background-color .18s ease, box-shadow .18s ease;
         }.dashboard-nav .site-nav__link:focus-visible {
-            outline: 3px solid rgba(48, 18, 227, 0.28);
+            outline: 3px solid rgba(29,78,216, .28);
             outline-offset: 2px;
         }
 
@@ -80,7 +80,7 @@
         .dashboard-mobile-nav a:focus-visible,
         .freelancer-active-project a:focus-visible,
         .freelancer-active-project--clickable:focus-visible {
-            outline: 3px solid rgba(48, 18, 227, 0.35);
+            outline: 3px solid rgba(29,78,216, .35);
             outline-offset: 3px;
         }
 
@@ -133,7 +133,7 @@
             width: min(1080px, calc(100% - 48px));
             margin: 0 auto;
             padding: 42px 0 68px;
-            color: #d0d4e8;
+            color: #0F172A;
             min-height: 62vh;
         }
 
@@ -144,7 +144,7 @@
 
         .proposals-eyebrow {
             margin: 0 0 10px;
-            color: #8690c5;
+            color: #64748B;
             font-size: .76rem;
             font-weight: 750;
             letter-spacing: .12em;
@@ -153,7 +153,7 @@
 
         .proposals-heading {
             margin: 0;
-            color: #d0d4e8;
+            color: #0F172A;
             font-family: inherit;
             font-size: clamp(2rem, 4vw, 2.7rem);
             font-weight: 750;
@@ -164,7 +164,7 @@
         .proposals-intro {
             max-width: 680px;
             margin: 14px 0 0;
-            color: #8690c5;
+            color: #64748B;
             line-height: 1.75;
         }
 
@@ -178,23 +178,23 @@
         .summary-card {
             min-width: 0;
             padding: 21px 22px;
-            border: 1px solid #2b3155;
+            border: 1px solid #E2E8F0;
             border-radius: 17px;
-            background: #131625;
+            background: #FFFFFF;
             box-shadow: 0 7px 24px rgb(36 39 31 / 3%);
         }
 
         .summary-card span {
             display: block;
             margin-bottom: 11px;
-            color: #8690c5;
+            color: #64748B;
             font-size: .82rem;
             font-weight: 650;
         }
 
         .summary-card strong {
             display: block;
-            color: #d0d4e8;
+            color: #0F172A;
             font-size: 1.85rem;
             font-weight: 750;
             letter-spacing: -.04em;
@@ -212,7 +212,7 @@
 
         .proposals-toolbar h2 {
             margin: 0; font-family: var(--font-display);
-            color: #d0d4e8;
+            color: #0F172A;
             font-size: 1.6rem;
             font-weight: 400;
             letter-spacing: -.02em;
@@ -222,17 +222,17 @@
             min-height: 44px;
             min-width: 180px;
             padding: 9px 35px 9px 12px;
-            border: 1px solid #2b3155;
+            border: 1px solid #E2E8F0;
             border-radius: 10px;
-            background: #131625;
-            color: #d0d4e8;
+            background: #FFFFFF;
+            color: #0F172A;
             font: inherit;
             font-size: .88rem;
         }
 
         .proposals-filter:focus-visible {
             outline: none;
-            border-color: #3012e3;
+            border-color: #1D4ED8;
             box-shadow: 0 0 0 3px rgb(80 64 216 / 13%);
         }
 
@@ -244,30 +244,30 @@
         .proposal-card {
             min-width: 0;
             padding: clamp(20px, 3vw, 26px);
-            border: 1px solid #2b3155;
+            border: 1px solid #E2E8F0;
             border-radius: 18px;
-            background: #131625;
+            background: #FFFFFF;
             box-shadow: 0 7px 24px rgb(36 39 31 / 3%);
             transition: border-color .18s ease, box-shadow .18s ease;
         }
         .invitations-section { margin: 0 0 32px; }
         .invitations-section h2 { margin: 0 0 14px; font-size: 1.25rem; }
         .invitations-list { display: grid; gap: 14px; }
-        .invitation-card { padding: 20px; border: 1px solid var(--border, #2b3155); border-radius: 12px; background: #131625; }
+        .invitation-card { padding: 20px; border: 1px solid var(--border, #E2E8F0); border-radius: 12px; background: #fff; }
         .invitation-card h3 { margin: 0 0 6px; font-size: 1.05rem; }
-        .invitation-card__meta, .invitation-card__message { margin: 8px 0 0; color: var(--text-muted, #b0b6d9); line-height: 1.55; }
+        .invitation-card__meta, .invitation-card__message { margin: 8px 0 0; color: var(--text-muted, #334155); line-height: 1.55; }
         .invitation-card__amount { margin: 14px 0 0; font-weight: 700; }
         .invitation-card__actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
-        .invitation-card__actions button { min-height: 40px; padding: 0 14px; border: 1px solid var(--wn-border, #2b3155); border-radius: 8px; background: #131625; color: var(--wn-ink, #d0d4e8); font-family: inherit; font-weight: 700; cursor: pointer; }
-        .invitation-card__actions .accept-invitation { border-color: var(--wn-purple, #3012e3); background: var(--wn-purple, #3012e3); color: #fff; }
-        .invitation-card__actions button:hover:not(:disabled) { background: var(--wn-purple-soft, #151829); color: var(--wn-purple, #848ec4); }
-        .invitation-card__actions .accept-invitation:hover:not(:disabled) { background: #3012e3; color: #fff; }
-        .invitation-card__actions button:focus-visible { outline: 3px solid rgba(48, 18, 227, 0.28); outline-offset: 2px; }
+        .invitation-card__actions button { min-height: 40px; padding: 0 14px; border: 1px solid var(--wn-border, #E2E8F0); border-radius: 8px; background: #fff; color: var(--wn-ink, #0F172A); font-family: inherit; font-weight: 700; cursor: pointer; }
+        .invitation-card__actions .accept-invitation { border-color: var(--wn-purple, #1D4ED8); background: var(--wn-purple, #1D4ED8); color: #fff; }
+        .invitation-card__actions button:hover:not(:disabled) { background: var(--wn-purple-soft, #EFF6FF); color: var(--wn-purple, #1D4ED8); }
+        .invitation-card__actions .accept-invitation:hover:not(:disabled) { background: #1D4ED8; color: #fff; }
+        .invitation-card__actions button:focus-visible { outline: 3px solid rgba(29,78,216,.28); outline-offset: 2px; }
         .invitation-card__actions button:disabled { opacity: .6; cursor: wait; }
-        .invitation-empty { padding: 18px; border: 1px dashed var(--wn-border, #2b3155); border-radius: 10px; color: var(--wn-muted, #8690c5); }
+        .invitation-empty { padding: 18px; border: 1px dashed var(--wn-border, #E2E8F0); border-radius: 10px; color: var(--wn-muted, #64748B); }
 
         .proposal-card:hover {
-            border-color: #2d345a;
+            border-color: #BFDBFE;
             box-shadow: 0 11px 28px rgb(36 39 31 / 6%);
         }
 
@@ -282,7 +282,7 @@
 
         .proposal-card h3 {
             margin: 0 0 9px;
-            color: #d0d4e8;
+            color: #0F172A;
             font-size: 1.12rem;
             font-weight: 750;
             line-height: 1.45;
@@ -294,16 +294,16 @@
             align-items: center;
             flex-wrap: wrap;
             gap: 8px;
-            color: #8690c5;
+            color: #64748B;
             font-size: .81rem;
         }
 
         .proposal-type {
             padding: 5px 9px;
-            border: 1px solid #2b3155;
+            border: 1px solid #E2E8F0;
             border-radius: 7px;
-            background: #141728;
-            color: #b0b6d9;
+            background: #F8FAFC;
+            color: #334155;
             font-weight: 650;
         }
 
@@ -329,21 +329,21 @@
         }
 
         .proposal-status--pending {
-            border-color: #67572c;
-            background: #352f17;
-            color: #f1c97e;
+            border-color: #F0DCA9;
+            background: #FEF3C7;
+            color: #805300;
         }
 
         .proposal-status--accepted {
-            border-color: #2f365d;
-            background: #161a2d;
-            color: #8ae5ad;
+            border-color: #CBE5D2;
+            background: #EAF5ED;
+            color: #166534;
         }
 
         .proposal-status--rejected {
-            border-color: #5e2828;
-            background: #141729;
-            color: #ec8383;
+            border-color: #F1CCCC;
+            background: #FEF2F2;
+            color: #B91C1C;
         }
 
         .proposal-details {
@@ -356,22 +356,22 @@
         .proposal-detail {
             min-width: 0;
             padding: 14px 15px;
-            border: 1px solid #272c4d;
+            border: 1px solid #F8FAFC;
             border-radius: 12px;
-            background: #141728;
+            background: #F8FAFC;
             overflow-wrap: anywhere;
         }
 
         .proposal-detail span {
             display: block;
             margin-bottom: 7px;
-            color: #8690c5;
+            color: #64748B;
             font-size: .78rem;
             font-weight: 600;
         }
 
         .proposal-detail strong {
-            color: #848ec4;
+            color: #1D4ED8;
             font-size: .93rem;
             font-weight: 750;
             line-height: 1.5;
@@ -380,14 +380,14 @@
 
         .proposal-cover-heading {
             margin: 0 0 8px;
-            color: #848ec4;
+            color: #1D4ED8;
             font-size: .87rem;
             font-weight: 750;
         }
 
         .proposal-cover-letter {
             margin: 0;
-            color: #b0b6d9;
+            color: #334155;
             font-size: .9rem;
             line-height: 1.75;
             white-space: pre-wrap;
@@ -397,26 +397,26 @@
         .proposals-message,
         .proposals-empty {
             padding: 34px 24px;
-            border: 1px solid #2b3155;
+            border: 1px solid #E2E8F0;
             border-radius: 17px;
-            background: #131625;
+            background: #FFFFFF;
             text-align: center;
         }
 
         .proposals-message {
-            color: #b0b6d9;
+            color: #334155;
             line-height: 1.7;
         }
 
         .proposals-message--error {
-            border-color: #612e29;
-            background: #141729;
-            color: #ec8383;
+            border-color: #F2C6C2;
+            background: #FEF2F2;
+            color: #B91C1C;
         }
 
         .proposals-empty h2 {
             margin: 0 0 9px;
-            color: #848ec4;
+            color: #1D4ED8;
             font-size: 1.25rem;
             font-weight: 750;
         }
@@ -424,7 +424,7 @@
         .proposals-empty p {
             max-width: 520px;
             margin: 0 auto 20px;
-            color: #8690c5;
+            color: #64748B;
             line-height: 1.7;
         }
 
@@ -435,9 +435,9 @@
             justify-content: center;
             min-height: 44px;
             padding: 0 17px;
-            border: 1px solid #2d11d4;
+            border: 1px solid #0F172A;
             border-radius: 9px;
-            background: #3012e3;
+            background: #1D4ED8;
             color: #FFFFFF;
             font: inherit;
             font-size: .86rem;
@@ -449,8 +449,8 @@
 
         .proposals-primary-link:hover,
         .proposals-retry-button:hover {
-            border-color: #3012e3;
-            background: #2d11d4;
+            border-color: #1D4ED8;
+            background: #1E40AF;
         }
 
         .visually-hidden {
@@ -468,7 +468,7 @@
         .proposals-page a:focus-visible,
         .proposals-page button:focus-visible,
         .proposals-page select:focus-visible {
-            outline: 3px solid rgba(70, 42, 238, 0.32);
+            outline: 3px solid rgb(80 64 216 / 32%);
             outline-offset: 3px;
         }
 
@@ -547,7 +547,7 @@
     <link rel="stylesheet" href="../../css/client-dashboard-refresh.css?v=20261103-hover">
     <link rel="stylesheet" href="../../css/freelancer-ui.css?v=20261103-hover">
     <script src="../../js/freelancer-organizations.js"></script>
-<link rel="stylesheet" href="../../css/theme-dark.css">
+<link rel="stylesheet" href="../../css/app.css">
 </head>
 
 <body class="dashboard-body freelancer-dashboard">
@@ -1080,7 +1080,6 @@ loadProjectInvitations();
     <script src="../../js/notifications.js"></script>
     <script src="../../js/worknest-footer.js?v=20261103-footer"></script>
     <script src="../../js/csrf.js?v=20261103-single-click"></script>
-<script src="../../js/ui-motion.js" defer></script>
 </body>
 </html>
 

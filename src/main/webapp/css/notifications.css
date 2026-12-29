@@ -14,19 +14,19 @@
     height: 44px;
     place-items: center;
     padding: 0;
-    border: 1px solid var(--color-border, #2b3155);
+    border: 1px solid var(--color-border, #E2E8F0);
     border-radius: 10px;
-    background: var(--color-surface, #131625);
-    color: var(--color-ink-soft, #b0b6d9);
+    background: var(--color-surface, #FFFFFF);
+    color: var(--color-ink-soft, #334155);
     cursor: pointer;
     transition: color 160ms ease, background-color 160ms ease, border-color 160ms ease;
 }
 
 .notification-toggle:hover,
 .notification-toggle[aria-expanded="true"] {
-    border-color: var(--client-accent-border, #2d345a);
-    background: var(--color-accent-soft, #151829);
-    color: var(--color-accent, #848ec4);
+    border-color: var(--client-accent-border, #BFDBFE);
+    background: var(--color-accent-soft, #EFF6FF);
+    color: var(--color-accent, #1D4ED8);
 }
 
 .notification-toggle:focus-visible,
@@ -48,9 +48,9 @@ button.notification-state:focus-visible {
     height: 19px;
     place-items: center;
     padding: 0 4px;
-    border: 2px solid var(--color-surface, #262b4b);
+    border: 2px solid var(--color-surface, #FFFFFF);
     border-radius: 999px;
-    background: var(--color-accent, #3012e3);
+    background: var(--color-accent, #1D4ED8);
     color: #FFFFFF;
     font-size: 10px;
     font-weight: 700;
@@ -66,11 +66,11 @@ button.notification-state:focus-visible {
     right: 0;
     width: min(420px, calc(100vw - 24px));
     overflow: hidden;
-    border: 1px solid var(--color-border, #2b3155);
+    border: 1px solid var(--color-border, #E2E8F0);
     border-radius: 14px;
-    background: var(--color-surface, #131625);
+    background: var(--color-surface, #FFFFFF);
     box-shadow: 0 16px 40px rgba(var(--client-shadow-rgb, 15, 23, 42), .14);
-    color: var(--color-ink, #d0d4e8);
+    color: var(--color-ink, #0F172A);
 }
 
 .notification-panel[hidden] { display: none; }
@@ -82,13 +82,13 @@ button.notification-state:focus-visible {
     justify-content: space-between;
     gap: 12px;
     padding: 12px 18px;
-    border-bottom: 1px solid var(--color-border, #2b3155);
-    background: var(--color-surface, #131625);
+    border-bottom: 1px solid var(--color-border, #E2E8F0);
+    background: var(--color-surface, #FFFFFF);
 }
 
 .notification-panel__title {
     margin: 0;
-    color: var(--color-ink, #d0d4e8);
+    color: var(--color-ink, #0F172A);
     font-family: var(--font-body, inherit);
     font-size: .98rem;
     font-weight: 700;
@@ -101,7 +101,7 @@ button.notification-state:focus-visible {
     border: 1px solid transparent;
     border-radius: 7px;
     background: transparent;
-    color: var(--color-accent, #848ec4);
+    color: var(--color-accent, #1D4ED8);
     font: inherit;
     font-size: .78rem;
     font-weight: 650;
@@ -110,8 +110,8 @@ button.notification-state:focus-visible {
 }
 
 .notification-mark-all:hover:not(:disabled) {
-    border-color: var(--client-accent-border, #2d345a);
-    background: var(--color-accent-soft, #151829);
+    border-color: var(--client-accent-border, #BFDBFE);
+    background: var(--color-accent-soft, #EFF6FF);
 }
 .notification-mark-all:disabled { opacity: .6; cursor: wait; }
 .notification-mark-all[hidden] { display: none; }
@@ -130,16 +130,16 @@ button.notification-state:focus-visible {
     grid-template-columns: 8px minmax(0, 1fr);
     gap: 12px;
     padding: 15px 18px;
-    border-bottom: 1px solid var(--color-border, #2b3155);
+    border-bottom: 1px solid var(--color-border, #E2E8F0);
     color: inherit;
     text-decoration: none;
     transition: background-color 160ms ease;
 }
 
 .notification-link:last-child { border-bottom: 0; }
-.notification-link:hover { background: var(--color-surface-muted, #141728); }
-.notification-link--unread { background: var(--color-accent-soft, #151829); }
-.notification-link--unread:hover { background: #16192b; }
+.notification-link:hover { background: var(--color-surface-muted, #F8FAFC); }
+.notification-link--unread { background: var(--color-accent-soft, #EFF6FF); }
+.notification-link--unread:hover { background: #E7F0FF; }
 
 .notification-dot {
     width: 8px;
@@ -149,19 +149,19 @@ button.notification-state:focus-visible {
     background: transparent;
 }
 
-.notification-link--unread .notification-dot { background: var(--color-accent, #3012e3); }
+.notification-link--unread .notification-dot { background: var(--color-accent, #1D4ED8); }
 .notification-copy { min-width: 0; }
 .notification-item-title {
     display: block;
     margin-bottom: 4px;
-    color: var(--color-ink, #d0d4e8);
+    color: var(--color-ink, #0F172A);
     font-size: .86rem;
     font-weight: 700;
     line-height: 1.4;
 }
 .notification-item-message {
     display: block;
-    color: var(--color-ink-muted, #8690c5);
+    color: var(--color-ink-muted, #64748B);
     font-size: .82rem;
     line-height: 1.5;
     overflow-wrap: anywhere;
@@ -169,7 +169,7 @@ button.notification-state:focus-visible {
 .notification-item-time {
     display: block;
     margin-top: 7px;
-    color: var(--color-ink-muted, #8690c5);
+    color: var(--color-ink-muted, #64748B);
     font-size: .74rem;
     line-height: 1.4;
 }
@@ -177,21 +177,21 @@ button.notification-state:focus-visible {
 .notification-state {
     margin: 0;
     padding: 28px 20px;
-    color: var(--color-ink-muted, #8690c5);
+    color: var(--color-ink-muted, #64748B);
     font-size: .86rem;
     line-height: 1.55;
     text-align: center;
 }
 
-.notification-state--error { color: var(--color-danger, #ec8383); }
+.notification-state--error { color: var(--color-danger, #B91C1C); }
 button.notification-state {
     width: 100%;
     border: 0;
-    background: var(--color-surface, #131625);
+    background: var(--color-surface, #FFFFFF);
     font: inherit;
     cursor: pointer;
 }
-button.notification-state:hover { background: var(--color-surface-muted, #141728); }
+button.notification-state:hover { background: var(--color-surface-muted, #F8FAFC); }
 
 @media (max-width: 650px) {
     .notification-toggle { width: 40px; min-width: 40px; height: 40px; }

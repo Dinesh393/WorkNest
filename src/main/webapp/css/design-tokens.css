@@ -1,12 +1,12 @@
 :root {
-  --color-page: #15182a;
-  --color-surface: #131625;
-  --color-surface-muted: #181b2f;
-  --color-ink: #cacee5;
-  --color-ink-soft: #a5acd4;
-  --color-ink-muted: #8993c6;
+  --color-page: #f8f7f2;
+  --color-surface: #ffffff;
+  --color-surface-muted: #eeede6;
+  --color-ink: #242820;
+  --color-ink-soft: #50564d;
+  --color-ink-muted: #74796f;
   --color-accent: #315b43;
-  --color-border: #30365e;
+  --color-border: #d8d9d0;
 
   --font-body: "DM Sans", sans-serif;
   --font-display: "DM Serif Display", serif;
@@ -23,8 +23,8 @@
   --reading-width: 65ch;
   --text-xl: 1.25rem;
   --color-accent-hover: #264a37;
-  --color-accent-soft: #181b2f;
-  --color-on-accent: #131625;
+  --color-accent-soft: #e6eee8;
+  --color-on-accent: #ffffff;
   --color-focus: #315b43;
   --color-success: #2f7d4f;
   --shadow-sheet: 0 12px 32px rgba(36, 40, 32, 0.10);

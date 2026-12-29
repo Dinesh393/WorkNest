@@ -156,7 +156,7 @@ p {
 
 .worknest-footer__group a:hover,
 .worknest-footer__group a:focus-visible {
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
     text-decoration: underline;
 }
 

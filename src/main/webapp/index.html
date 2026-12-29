@@ -1,199 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="WorkNest helps clients and freelancers find the right projects, agree on the work, and manage delivery together.">
-    <meta name="theme-color" content="#F8FAFC">
-    <title>WorkNest | Find good work. Work well together.</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/design-tokens.css">
-    <link rel="stylesheet" href="css/base.css">
-    <link rel="stylesheet" href="css/components.css">
-    <link rel="stylesheet" href="css/home-page.css">
-    <script type="module" src="js/main.js"></script>
-<link rel="stylesheet" href="css/theme-dark.css">
-</head>
-<body class="public-home">
-    <a class="skip-link" href="#main-content">Skip to content</a>
-
-    <header class="site-header home-header">
-        <div class="site-header__inner">
-            <a class="wordmark" href="index.html" aria-label="WorkNest home">worknest<span class="wordmark__period">.</span></a>
-            <button class="nav-toggle" type="button" data-nav-toggle aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation">
-                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
-            </button>
-            <nav class="site-nav home-nav" id="primary-navigation" data-nav-menu aria-label="Main navigation">
-                <a class="site-nav__link" href="#how-it-works">How it works</a>
-                <a class="site-nav__link" href="#for-clients">For clients</a>
-                <a class="site-nav__link" href="#for-freelancers">For freelancers</a>
-                <div class="site-nav__mobile-actions">
-                    <a class="button button--quiet" href="login.html">Log in</a>
-                    <a class="button button--primary" href="register.html">Create an account <span aria-hidden="true">&#8594;</span></a>
-                </div>
-            </nav>
-            <div class="site-header__actions home-header__actions">
-                <a class="site-nav__link" href="login.html">Log in</a>
-                <a class="button button--primary" href="register.html">Create an account <span aria-hidden="true">&#8594;</span></a>
-            </div>
-        </div>
-    </header>
-
-    <main id="main-content">
-        <section class="home-hero" aria-labelledby="home-title">
-            <div class="home-hero__inner">
-                <div class="home-hero__copy">
-                    <p class="home-eyebrow"><span aria-hidden="true"></span>Independent work, made clearer</p>
-                    <h1 id="home-title">Find good work.<br><em>Work well together.</em></h1>
-                    <p class="home-hero__description">WorkNest gives clients and freelancers a straightforward way to find each other, agree on a project, and keep the work moving.</p>
-                    <div class="home-hero__actions">
-                        <a class="home-button home-button--primary" href="register.html">Get started <span aria-hidden="true">&#8594;</span></a>
-                        <a class="home-text-link" href="#how-it-works">See how WorkNest works</a>
-                    </div>
-                    <p class="home-hero__note">For clients with a project and freelancers ready to do their next good work.</p>
-                </div>
-                <div class="home-hero__preview" aria-label="Example WorkNest project workspace">
-                    <div class="workspace-preview workspace-preview--complete">
-                        <div class="workspace-preview__top">
-                            <span>PROJECT WORKSPACE</span>
-                            <span class="workspace-preview__status"><i aria-hidden="true"></i> COMPLETED</span>
-                        </div>
-                        <div class="workspace-preview__body">
-                            <p class="workspace-preview__label">SAMPLE PROJECT</p>
-                            <h2>Website refresh</h2>
-                            <p class="workspace-preview__summary">Design and frontend development</p>
-                            <div class="workspace-preview__divider"></div>
-                            <div class="workspace-preview__progress-heading"><strong>Project timeline</strong><span>3 of 3 stages</span></div>
-                            <div class="workspace-preview__progress workspace-preview__progress--complete" role="img" aria-label="All three sample project stages are complete"><span></span></div>
-                            <div class="workspace-preview__milestones workspace-preview__milestones--complete" aria-label="Project started, proposal accepted, and delivery completed">
-                                <span class="is-complete">Project started</span>
-                                <span class="is-complete">Proposal accepted</span>
-                                <span class="is-complete">Delivery completed</span>
-                            </div>
-                            <div class="workspace-preview__update">
-                                <span class="workspace-preview__update-mark" aria-hidden="true">&#10003;</span>
-                                <div><p>PROJECT STATUS</p><strong>Delivery approved and work completed</strong><span>Sample project lifecycle</span></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="home-proof" aria-label="WorkNest project features">
-            <div class="home-proof__inner">
-                <p>From the first project brief</p>
-                <span aria-hidden="true"></span>
-                <p>to proposals and hiring</p>
-                <span aria-hidden="true"></span>
-                <p>through progress and delivery</p>
-            </div>
-        </section>
-
-        <section class="home-process home-section" id="how-it-works" aria-labelledby="process-title">
-            <div class="home-section__heading">
-                <p class="home-eyebrow"><span aria-hidden="true"></span>A practical project flow</p>
-                <h2 id="process-title">A clearer way to<br><em>get work done.</em></h2>
-                <p>WorkNest keeps the important project steps easy to find for both people doing the work.</p>
-            </div>
-            <ol class="process-steps">
-                <li><span class="process-steps__number">01</span><div><h3>Set out the work</h3><p>Clients share the project description, required skills, budget, and deadline.</p></div></li>
-                <li><span class="process-steps__number">02</span><div><h3>Find the right fit</h3><p>Freelancers send proposals. Clients review them or invite a freelancer directly.</p></div></li>
-                <li><span class="process-steps__number">03</span><div><h3>Keep the project moving</h3><p>After hiring, both sides use a shared workspace for updates and delivery.</p></div></li>
-                <li><span class="process-steps__number">04</span><div><h3>Review the delivery</h3><p>Clients can approve the work or request a revision before the project is completed.</p></div></li>
-            </ol>
-        </section>
-
-        <section class="home-role home-role--client" id="for-clients" aria-labelledby="client-title">
-            <div class="home-role__inner">
-                <div class="home-role__heading">
-                    <p class="home-eyebrow"><span aria-hidden="true"></span>For clients</p>
-                    <h2 id="client-title">Bring your project<br>to the right people.</h2>
-                    <p>Post a clear brief, compare freelancer proposals, and follow the work from acceptance to final review.</p>
-                    <a class="home-text-link" href="register.html">Start as a client <span aria-hidden="true">&#8594;</span></a>
-                </div>
-                <div class="home-role__details">
-                    <ul>
-                        <li>Describe your project and budget</li>
-                        <li>Review proposals and freelancer profiles</li>
-                        <li>Invite a freelancer or accept a proposal</li>
-                        <li>Track updates and review delivery</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section class="home-role home-role--freelancer" id="for-freelancers" aria-labelledby="freelancer-title">
-            <div class="home-role__inner">
-                <div class="home-role__heading">
-                    <p class="home-eyebrow"><span aria-hidden="true"></span>For freelancers</p>
-                    <h2 id="freelancer-title">Find work that fits<br>what you do.</h2>
-                    <p>Build a profile, explore open projects, and show clients how you would approach their work.</p>
-                    <a class="home-text-link" href="register.html">Start as a freelancer <span aria-hidden="true">&#8594;</span></a>
-                </div>
-                <div class="home-role__details">
-                    <ul>
-                        <li>Share your skills and experience</li>
-                        <li>Find projects and submit proposals</li>
-                        <li>Receive direct project invitations</li>
-                        <li>Manage accepted work in one place</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section class="home-workspace home-section" aria-labelledby="workspace-title">
-            <div class="home-workspace__intro">
-                <p class="home-eyebrow"><span aria-hidden="true"></span>More than a listing</p>
-                <h2 id="workspace-title">The work stays<br><em>in view.</em></h2>
-                <p>Finding a project is only the start. WorkNest keeps the conversation around the project organized as it moves forward.</p>
-                <a class="home-text-link" href="register.html">Create your account <span aria-hidden="true">&#8594;</span></a>
-            </div>
-            <div class="workspace-points">
-                <article><span>01</span><div><h3>Profiles with useful details</h3><p>See freelancer introductions, skills, experience, and availability information.</p></div></article>
-                <article><span>02</span><div><h3>Updates tied to the project</h3><p>Keep progress notes and final submissions with the project they belong to.</p></div></article>
-                <article><span>03</span><div><h3>Clear review decisions</h3><p>Approve a delivery or ask for a revision, with the project status kept current.</p></div></article>
-                <article><span>04</span><div><h3>Optional AI assistance</h3><p>Use AI to draft project details or summarize proposals, then make your own decision.</p></div></article>
-            </div>
-        </section>
-
-        <section class="home-faq home-section" aria-labelledby="faq-title">
-            <div class="home-section__heading">
-                <p class="home-eyebrow"><span aria-hidden="true"></span>Good to know</p>
-                <h2 id="faq-title">A few common<br><em>questions.</em></h2>
-            </div>
-            <div class="faq-list">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>WorkNest | Find good work. Work well together.</title>
+<link rel="stylesheet" href="css/app.css"></head><body class="land">
+<header class="top"><a class="wordmark" href="index.html">worknest<span>.</span></a>
+<button class="nav-toggle" type="button" data-nav-toggle aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation">☰</button>
+<nav id="primary-navigation" data-nav-menu aria-label="Main navigation"><a class="site-nav__link" href="#how">How it works</a><a class="site-nav__link" href="#features">Features</a><a class="site-nav__link" href="#faq">Questions</a><a href="login.html">Log in</a><a class="btn" href="register.html">Create account</a></nav></header>
+<main>
+<section class="hero"><div><h1>Great projects start with the <mark>right people.</mark></h1><p>Post work, compare proposals and follow every delivery in one shared workspace.</p>
+<a class="btn" href="register.html">Get started</a> <a class="btn ghost" href="login.html">Log in</a></div>
+<div class="stage" role="img" aria-label="Example of a project moving from proposal to delivery">
+<div class="chip c1"><b>Project posted</b><span>Website refresh</span></div><div class="chip c2"><b>Proposal accepted</b><span>Design and frontend</span></div><div class="chip c3"><b>Delivery approved ✓</b><span>Sample project</span></div></div></section>
+<div class="ticker" aria-hidden="true"><p>Web design ✦ Java development ✦ Writing ✦ Marketing ✦ Data ✦ Mobile apps ✦ Illustration ✦ Web design ✦ Java development ✦ Writing ✦ Marketing ✦ Data ✦ Mobile apps ✦ Illustration ✦ Web design ✦ Java development ✦ Writing ✦ Marketing ✦ Data ✦ Mobile apps ✦ Illustration ✦ Web design ✦ Java development ✦ Writing ✦ Marketing ✦ Data ✦ Mobile apps ✦ Illustration ✦ </p></div>
+<section id="how" class="wrap"><h2>How it works</h2><input type="radio" name="role" id="rc" checked><input type="radio" name="role" id="rf">
+<div class="switch"><label for="rc">I’m hiring</label><label for="rf">I’m freelancing</label></div>
+<ol class="steps sc"><li><h3>Post a project</h3><p>Share the brief, skills, budget and deadline.</p></li><li><h3>Choose your freelancer</h3><p>Compare proposals or send an invitation.</p></li><li><h3>Review the delivery</h3><p>Approve the work or ask for a revision.</p></li></ol>
+<ol class="steps sf"><li><h3>Build your profile</h3><p>Show your skills and experience.</p></li><li><h3>Send a proposal</h3><p>Find open projects or accept an invitation.</p></li><li><h3>Deliver the work</h3><p>Post updates and submit when ready.</p></li></ol></section>
+<section id="features" class="wrap"><h2>Everything stays in view</h2><div class="bento">
+<article class="tile wide indigo"><h3>One workspace per project</h3><p>Progress notes, submissions and review decisions stay with the project they belong to.</p></article>
+<article class="tile sun"><h3>Useful profiles</h3><p>See skills, experience and availability.</p></article>
+<article class="tile mint"><h3>Notifications</h3><p>Know when something changes on your project.</p></article>
+<article class="tile wide coral"><h3>Optional AI help</h3><p>Draft project details or summarize proposals. You make the decision.</p></article></div></section>
+<section id="faq" class="wrap"><h2>Common questions</h2><div class="faq-list">
                 <details><summary>Who can use WorkNest?</summary><p>Clients can post projects and hire freelancers. Freelancers can create a profile, find projects, and submit proposals.</p></details>
                 <details><summary>How does a project begin?</summary><p>A client posts a project. Freelancers can submit proposals, and the client can also invite a freelancer directly.</p></details>
                 <details><summary>Can I track work after a proposal is accepted?</summary><p>Yes. The client and freelancer can use the project workspace for progress updates, delivery, and review.</p></details>
                 <details><summary>Does AI make the hiring decision?</summary><p>No. AI can help prepare project details or summarize proposals. The client reviews the original information and decides who to hire.</p></details>
-            </div>
-        </section>
-
-        <section class="home-cta" aria-labelledby="cta-title">
-            <div class="home-cta__inner">
-                <div><p class="home-eyebrow"><span aria-hidden="true"></span>Start with your next project</p><h2 id="cta-title">Good work starts<br>with a clear first step.</h2></div>
-                <a class="home-button home-button--light" href="register.html">Create a WorkNest account <span aria-hidden="true">&#8594;</span></a>
-            </div>
-        </section>
-    </main>
-
-    <footer class="home-footer">
-        <div class="home-footer__main">
-            <div class="home-footer__brand">
-                <a class="wordmark" href="index.html">worknest<span class="wordmark__period">.</span></a>
-                <p>A shared place for clients and freelancers to organize project work.</p>
-            </div>
-            <nav class="home-footer__group" aria-label="Explore WorkNest"><h2>Explore</h2><a href="#how-it-works">How it works</a><a href="#for-clients">For clients</a><a href="#for-freelancers">For freelancers</a></nav>
-            <nav class="home-footer__group" aria-label="Account links"><h2>Account</h2><a href="login.html">Log in</a><a href="register.html">Create an account</a></nav>
-            <nav class="home-footer__group" aria-label="Support and policies"><h2>Support</h2><a href="legal/help.html">Help and support</a><a href="legal/terms.html">Terms and conditions</a><a href="legal/privacy.html">Privacy policy</a></nav>
-        </div>
-        <div class="home-footer__bottom"><div><span>© <span data-current-year></span> WorkNest</span><span>Project collaboration for clients and freelancers.</span></div></div>
-    </footer>
-    <script src="js/csrf.js?v=20261103-single-click"></script>
-<script src="js/ui-motion.js" defer></script>
-</body>
-</html>
+            </div></section>
+<section class="cta"><h2>Ready for your next project?</h2><a class="btn" href="register.html">Create your account</a></section></main>
+<footer class="wrap foot"><a href="legal/help.html">Help</a><a href="legal/privacy.html">Privacy</a><a href="legal/terms.html">Terms</a></footer>
+<script type="module" src="js/main.js"></script><script src="js/csrf.js?v=20261103-single-click"></script></body></html>

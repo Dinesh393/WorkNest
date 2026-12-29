@@ -14,47 +14,47 @@
     <link rel="stylesheet" href="../../css/components.css">
     <link rel="stylesheet" href="../../css/client-ui.css">
     <style>
-        html body.dashboard-body header.site-header { position: sticky; top: 0; z-index: 50; background: rgba(19, 22, 37, 0.96); border-bottom: 1px solid #2b3155; }
+        html body.dashboard-body header.site-header { position: sticky; top: 0; z-index: 50; background: rgba(255, 255, 255, .96); border-bottom: 1px solid #E2E8F0; }
         html body.dashboard-body header.site-header .site-header__inner { width: min(calc(100% - 48px), 1180px); min-height: 88px; margin: 0 auto; display: flex; align-items: center; gap: 32px; }
-        html body.dashboard-body header.site-header .wordmark { flex: 0 0 auto; color: #d0d4e8; font-size: 1.6rem; font-weight: 800; letter-spacing: -.055em; text-decoration: none; }
+        html body.dashboard-body header.site-header .wordmark { flex: 0 0 auto; color: #0F172A; font-size: 1.6rem; font-weight: 800; letter-spacing: -.055em; text-decoration: none; }
         html body.dashboard-body header.site-header nav.dashboard-nav { display: flex; flex: 1 1 auto; align-items: center; justify-content: center; gap: 8px; min-width: 0; }
-        html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link { display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 10px; background: transparent; color: #8690c5; font-size: .95rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
+        html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link { display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border-radius: 10px; background: transparent; color: #64748B; font-size: .95rem; font-weight: 600; text-decoration: none; white-space: nowrap; }
         html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link:hover,
-        html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link:focus-visible { background: #151829; color: #848ec4; }
+        html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link:focus-visible { background: #EFF6FF; color: #1D4ED8; }
         html body.dashboard-body header.site-header .site-header__actions { display: flex; flex: 0 0 auto; align-items: center; gap: 16px; }
-        html body.dashboard-body header.site-header .dashboard-role { display: inline-flex; align-items: center; min-height: 34px; padding: 0 13px; border: 1px solid #2b3155; border-radius: 999px; background: #131625; color: #8690c5; font-size: .8rem; font-weight: 700; white-space: nowrap; }
+        html body.dashboard-body header.site-header .dashboard-role { display: inline-flex; align-items: center; min-height: 34px; padding: 0 13px; border: 1px solid #E2E8F0; border-radius: 999px; background: #fff; color: #64748B; font-size: .8rem; font-weight: 700; white-space: nowrap; }
         html body.dashboard-body header.site-header .site-header__actions form { margin: 0; }
         html body.dashboard-body header.site-header .site-header__actions .button { min-height: 46px; padding: 0 20px; border-radius: 10px; }
         @media (max-width: 900px) { html body.dashboard-body header.site-header .site-header__inner { flex-wrap: wrap; gap: 8px 16px; min-height: 0; padding-block: 14px; } html body.dashboard-body header.site-header nav.dashboard-nav { order: 3; flex: 1 0 100%; justify-content: flex-start; } html body.dashboard-body header.site-header .site-header__actions { margin-left: auto; } }
         @media (max-width: 650px) { html body.dashboard-body header.site-header .wordmark { font-size: 1.4rem; } html body.dashboard-body header.site-header nav.dashboard-nav { overflow-x: auto; flex-wrap: nowrap; scrollbar-width: none; } html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link { flex: 0 0 auto; min-height: 42px; padding: 0 13px; font-size: .88rem; } html body.dashboard-body header.site-header .dashboard-role { display: none; } }
         .freelancer-profile-page { width: min(calc(100% - 32px), 900px); margin: 42px auto 70px; }
-        .profile-back { display: inline-block; margin-bottom: 24px; color: #848ec4; font-weight: 700; text-decoration: none; }
+        .profile-back { display: inline-block; margin-bottom: 24px; color: #1D4ED8; font-weight: 700; text-decoration: none; }
         .profile-back:hover { text-decoration: underline; }
-        .freelancer-profile-card { padding: clamp(22px, 5vw, 40px); border: 1px solid #2b3155; border-radius: 18px; background: #131625; box-shadow: 0 8px 28px rgba(36,39,31,.04); }
-        .profile-eyebrow { margin: 0 0 10px; color: #848ec4; font-size: .75rem; font-weight: 750; letter-spacing: .1em; }
-        .profile-name { margin: 0; color: #d0d4e8; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.04em; }
-        .profile-headline { margin: 10px 0 0; color: #8690c5; font-size: 1.12rem; line-height: 1.5; }
+        .freelancer-profile-card { padding: clamp(22px, 5vw, 40px); border: 1px solid #E2E8F0; border-radius: 18px; background: #fff; box-shadow: 0 8px 28px rgba(36,39,31,.04); }
+        .profile-eyebrow { margin: 0 0 10px; color: #1D4ED8; font-size: .75rem; font-weight: 750; letter-spacing: .1em; }
+        .profile-name { margin: 0; color: #0F172A; font-size: clamp(2rem, 5vw, 3rem); letter-spacing: -.04em; }
+        .profile-headline { margin: 10px 0 0; color: #64748B; font-size: 1.12rem; line-height: 1.5; }
         .profile-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
-        .profile-meta span { padding: 8px 12px; border: 1px solid #2b3155; border-radius: 999px; color: #aeb5d8; background: #141728; font-size: .9rem; }
-        .profile-section { margin-top: 30px; padding-top: 24px; border-top: 1px solid #2b3155; }
-        .profile-section h2 { margin: 0 0 12px; color: #d0d4e8; font-size: 1.15rem; }
-        .profile-overview { margin: 0; color: #8690c5; line-height: 1.75; white-space: pre-wrap; overflow-wrap: anywhere; }
+        .profile-meta span { padding: 8px 12px; border: 1px solid #E2E8F0; border-radius: 999px; color: #484A43; background: #F8FAFC; font-size: .9rem; }
+        .profile-section { margin-top: 30px; padding-top: 24px; border-top: 1px solid #E2E8F0; }
+        .profile-section h2 { margin: 0 0 12px; color: #0F172A; font-size: 1.15rem; }
+        .profile-overview { margin: 0; color: #64748B; line-height: 1.75; white-space: pre-wrap; overflow-wrap: anywhere; }
         .profile-skills { display: flex; flex-wrap: wrap; gap: 9px; margin: 0; padding: 0; list-style: none; }
-        .profile-skills li { padding: 8px 12px; border-radius: 999px; background: #151829; color: #8892c6; font-size: .9rem; font-weight: 650; }
-        .profile-portfolio { color: #848ec4; font-weight: 700; overflow-wrap: anywhere; }
+        .profile-skills li { padding: 8px 12px; border-radius: 999px; background: #EFF6FF; color: #4332B8; font-size: .9rem; font-weight: 650; }
+        .profile-portfolio { color: #1D4ED8; font-weight: 700; overflow-wrap: anywhere; }
         .profile-links { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; }
-        .profile-links a { color: #848ec4; font-weight: 700; overflow-wrap: anywhere; }
+        .profile-links a { color: #1D4ED8; font-weight: 700; overflow-wrap: anywhere; }
         .profile-links a:hover { text-decoration: underline; }
-        .profile-message { padding: 18px 20px; border: 1px solid #2b3155; border-radius: 12px; color: #9ca5d0; background: #131625; line-height: 1.6; }
-        .profile-message--error { color: #e48f8b; background: #16192c; border-color: #602d29; }
+        .profile-message { padding: 18px 20px; border: 1px solid #E2E8F0; border-radius: 12px; color: #5E6058; background: #fff; line-height: 1.6; }
+        .profile-message--error { color: #A12B25; background: #FCE8E6; border-color: #F5C6C2; }
         [hidden] { display: none !important; }
         .profile-meta[hidden] { display: none; }
-        html body.dashboard-body header.site-header .site-nav__link[aria-current="page"] { background: #151829; color: #848ec4; }
+        html body.dashboard-body header.site-header .site-nav__link[aria-current="page"] { background: #EFF6FF; color: #1D4ED8; }
         @media (max-width: 600px) { .freelancer-profile-page { margin-top: 28px; } }
     </style>
     <link rel="stylesheet" href="../../css/notifications.css">
     <link rel="stylesheet" href="../../css/client-dashboard-refresh.css?v=20261103-hover">
-<link rel="stylesheet" href="../../css/theme-dark.css">
+<link rel="stylesheet" href="../../css/app.css">
 </head>
 <body class="dashboard-body client-dashboard">
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -221,6 +221,5 @@ loadProfile();
     <script src="../../js/notifications.js"></script>
     <script src="../../js/worknest-footer.js?v=20261103-footer"></script>
     <script src="../../js/csrf.js?v=20261103-single-click"></script>
-<script src="../../js/ui-motion.js" defer></script>
 </body>
 </html>

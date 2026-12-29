@@ -1,19 +1,19 @@
 /* WorkNest client workspace theme: aligned with the public, login, and register pages. */
-:root { --client-canvas: #141728; }
+:root { --client-canvas: #F8FAFC; }
 html { background-color: var(--client-canvas); }
 
 body.dashboard-body {
     min-height: 100vh;
     --color-page: var(--client-canvas);
-    --color-surface: #131625;
-    --color-surface-muted: #15182a;
-    --color-ink: #d0d4e8;
-    --color-ink-soft: #b0b6d9;
-    --color-ink-muted: #8690c5;
-    --color-border: #2b3155;
-    --color-accent: #3012e3;
-    --color-accent-hover: #2d11d4;
-    --color-accent-soft: #151829;
+    --color-surface: #FFFFFF;
+    --color-surface-muted: #F1F5F9;
+    --color-ink: #0F172A;
+    --color-ink-soft: #334155;
+    --color-ink-muted: #64748B;
+    --color-border: #E2E8F0;
+    --color-accent: #1D4ED8;
+    --color-accent-hover: #1E40AF;
+    --color-accent-soft: #EFF6FF;
     --color-on-accent: var(--color-surface);
     --color-focus: var(--color-accent);
     --color-success: #166534;
@@ -29,23 +29,23 @@ body.dashboard-body {
     --wn-blue: var(--color-accent);
     --wn-blue-soft: var(--color-accent-soft);
     --wn-shadow: 0 14px 34px rgba(var(--client-shadow-rgb), .08), 0 3px 9px rgba(var(--client-shadow-rgb), .035);
-    --client-border-strong: #2f365e;
-    --client-border-hover: #323a64;
+    --client-border-strong: #CBD5E1;
+    --client-border-hover: #93C5FD;
     --client-danger-hover: #991B1B;
-    --client-accent-border: #2d345a;
-    --client-accent-tint: #171b2e;
+    --client-accent-border: #BFDBFE;
+    --client-accent-tint: #DBEAFE;
     --client-primary-shadow: #173EA8;
     --client-primary-shadow-hover: #173782;
     --client-primary-rgb: 29, 78, 216;
     --client-shadow-rgb: 15, 23, 42;
-    --client-success-soft: #151829;
-    --client-success-border: #2e355c;
-    --client-danger-soft: #141729;
-    --client-danger-border: #5c2727;
-    --client-accent-text: #a3abd3;
+    --client-success-soft: #F0FDF4;
+    --client-success-border: #BBF7D0;
+    --client-danger-soft: #FEF2F2;
+    --client-danger-border: #FECACA;
+    --client-accent-text: #1E3A8A;
     --client-warm-accent: #D97706;
-    --client-surface-highlight: rgba(19, 22, 37, 0.9);
-    --client-modal-overlay: rgba(45, 17, 212, 0.48);
+    --client-surface-highlight: rgba(255, 255, 255, .9);
+    --client-modal-overlay: rgba(15, 23, 42, .48);
     background-color: var(--color-page);
     color: var(--color-ink);
 }
@@ -141,7 +141,7 @@ html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link
 html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link:focus-visible,
 html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link[aria-current="page"] {
     background-color: var(--color-accent-soft);
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
 }
 
 html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link:hover::after,
@@ -216,7 +216,7 @@ body.dashboard-body :is(.button--secondary, .secondary-button, .action-button--s
 body.dashboard-body :is(.button--secondary, .secondary-button, .action-button--secondary, .edit-button--secondary, .status-dialog-button, .cancel-dialog-button):hover:not(:disabled) {
     border-color: var(--client-border-hover);
     background-color: var(--color-accent-soft);
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
 }
 
 body.dashboard-body :is(button, a, input, select, textarea, [role="tab"]):focus-visible {
@@ -246,7 +246,7 @@ body.dashboard-body :is(.dashboard-welcome h1, .dashboard-section__header h2, .p
 }
 
 body.dashboard-body :is(.dashboard-welcome > p:last-child, .dashboard-section__header p, .project-form-heading p, .edit-project-heading p, .proposals-intro, .workspace-subtitle, .overview-description, .profile-overview) { color: var(--color-ink-soft); }
-body.dashboard-body :is(.eyebrow, .profile-eyebrow, .workspace-eyebrow) { color: var(--wn-accent-text); }
+body.dashboard-body :is(.eyebrow, .profile-eyebrow, .workspace-eyebrow) { color: var(--color-accent); }
 
 body.dashboard-body :is(.dashboard-stat, .project-card, .project-create-card, .summary-card, .panel, .state-card, .proposal-card, .ai-summary-panel, .project-form-section, .edit-project-card, .freelancer-profile-card, .workspace-card, .overview-item, .skeleton-card) {
     border: 1px solid var(--color-border);
@@ -273,7 +273,7 @@ body.dashboard-body :is(.project-create-card, .filter-tab[aria-pressed="true"], 
     color: var(--client-accent-text);
 }
 
-body.dashboard-body :is(.project-status, .workspace-status, .status-badge) { border: 1px solid var(--client-accent-border); background-color: var(--color-accent-soft); color: var(--wn-accent-text); }
+body.dashboard-body :is(.project-status, .workspace-status, .status-badge) { border: 1px solid var(--client-accent-border); background-color: var(--color-accent-soft); color: var(--color-accent-hover); }
 body.dashboard-body :is(.project-status--in_progress, .status-in_progress, .workspace-status--progress, .project-status--completed, .status-completed, .workspace-status--completed) { border-color: var(--client-success-border); background-color: var(--client-success-soft); color: var(--color-success); }
 body.dashboard-body :is(.project-status--cancelled, .status-cancelled, .workspace-status--cancelled) { border-color: var(--client-danger-border); background-color: var(--client-danger-soft); color: var(--color-danger); }
 body.dashboard-body :is(.dashboard-stat, .dashboard-stat--attention) { border-color: var(--color-border); background-color: var(--color-surface); }
@@ -295,11 +295,11 @@ body.dashboard-body :is(input, textarea, select)::placeholder { color: var(--col
 body.dashboard-body :is(.form-field label, .form-section-heading, .form-help, .field-error) { color: var(--color-ink-soft); }
 body.dashboard-body .skill-chips { border-color: var(--client-border-strong); border-radius: 8px; background-color: var(--color-surface); }
 body.dashboard-body .skill-chips:focus-within { border-color: var(--color-accent); box-shadow: 0 0 0 3px rgba(var(--client-primary-rgb), .13); }
-body.dashboard-body .skill-chip { border: 1px solid var(--client-accent-border); background-color: var(--color-accent-soft); color: var(--wn-accent-text); }
+body.dashboard-body .skill-chip { border: 1px solid var(--client-accent-border); background-color: var(--color-accent-soft); color: var(--color-accent-hover); }
 body.dashboard-body .skill-chip button:hover { background-color: var(--client-accent-tint); }
 
-body.dashboard-body :is(.back-link, .profile-back, .workspace-back, .freelancer-profile-link, .link-button) { color: var(--wn-accent-text); }
-body.dashboard-body :is(.back-link:hover, .profile-back:hover, .workspace-back:hover, .freelancer-profile-link:hover, .link-button:hover) { color: var(--wn-accent-text); }
+body.dashboard-body :is(.back-link, .profile-back, .workspace-back, .freelancer-profile-link, .link-button) { color: var(--color-accent); }
+body.dashboard-body :is(.back-link:hover, .profile-back:hover, .workspace-back:hover, .freelancer-profile-link:hover, .link-button:hover) { color: var(--color-accent-hover); }
 body.dashboard-body :is(.project-card__details, .summary-fact, .overview-item) { border-color: var(--color-border); background-color: var(--color-page); }
 body.dashboard-body :is(.timeline, .workspace-timeline)::before { background-color: var(--client-accent-tint); }
 body.dashboard-body :is(.timeline-dot, .activity-marker, .ws-tab__dot) { border-color: var(--color-accent); }
@@ -373,7 +373,7 @@ body.dashboard-body :is(.review-button--secondary, .review-button--revision, .re
 body.dashboard-body :is(.review-button--secondary, .review-button--revision, .review-button--cancel):hover:not(:disabled) {
     border-color: var(--client-border-hover);
     background-color: var(--color-accent-soft);
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
 }
 
 body.dashboard-body .cancel-dialog-button--danger:hover:not(:disabled) {
@@ -388,7 +388,7 @@ body.dashboard-body.create-project-page .create-project-main {
 
 body.dashboard-body.create-project-page .back-link {
     margin-bottom: 22px;
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
 }
 
 body.dashboard-body.create-project-page .project-form-heading {
@@ -436,7 +436,7 @@ body.dashboard-body.create-project-page .form-step {
     border: 1px solid var(--client-accent-border);
     border-radius: 10px;
     background-color: var(--color-accent-soft);
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
 }
 
 body.dashboard-body.create-project-page .form-section-heading h2,
@@ -536,7 +536,7 @@ body.dashboard-body.create-project-page .project-posting-guide {
 }
 body.dashboard-body.create-project-page .project-posting-guide__eyebrow {
     margin: 0 0 11px;
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
     font-size: .72rem;
     font-weight: 700;
     letter-spacing: .1em;
@@ -577,7 +577,7 @@ body.dashboard-body.create-project-page .project-posting-guide__steps li > span 
     border: 1px solid var(--client-accent-border);
     border-radius: 8px;
     background-color: var(--color-accent-soft);
-    color: var(--wn-accent-text);
+    color: var(--color-accent);
     font-size: .72rem;
     font-weight: 700;
 }
