@@ -1,19 +1,19 @@
 /* Blue palette used by the public home, login, and registration pages. */
 body {
-    --primary: #1D4ED8;
-    --primary-hover: #1D4ED8;
-    --primary-soft: #EFF6FF;
-    --accent: #1D4ED8;
-    --accent-soft: #EFF6FF;
-    --bg: #EFF6FF;
+    --primary: #200fe6;
+    --primary-hover: #200fe6;
+    --primary-soft: #f0efff;
+    --accent: #200fe6;
+    --accent-soft: #f0efff;
+    --bg: #f0efff;
     --surface: #FFFFFF;
-    --text: #1D4ED8;
-    --text-muted: #1D4ED8;
-    --border: #EFF6FF;
-    --success: #1D4ED8;
-    --warning: #1D4ED8;
-    --danger: #1D4ED8;
-    --overlay: #EFF6FF;
+    --text: #200fe6;
+    --text-muted: #200fe6;
+    --border: #f0efff;
+    --success: #200fe6;
+    --warning: #200fe6;
+    --danger: #200fe6;
+    --overlay: #f0efff;
 }
 
 body.auth-body .site-header,

@@ -11,13 +11,13 @@ body.dashboard-body {
     --color-ink-soft: #334155;
     --color-ink-muted: #64748B;
     --color-border: #E2E8F0;
-    --color-accent: #1D4ED8;
-    --color-accent-hover: #1E40AF;
-    --color-accent-soft: #EFF6FF;
+    --color-accent: #200fe6;
+    --color-accent-hover: #1b0cc1;
+    --color-accent-soft: #f0efff;
     --color-on-accent: var(--color-surface);
     --color-focus: var(--color-accent);
     --color-success: #166534;
-    --color-warning: #92400E;
+    --color-warning: #eb502e;
     --color-danger: #B91C1C;
     --wn-ink: var(--color-ink);
     --wn-muted: var(--color-ink-muted);
@@ -30,158 +30,25 @@ body.dashboard-body {
     --wn-blue-soft: var(--color-accent-soft);
     --wn-shadow: 0 14px 34px rgba(var(--client-shadow-rgb), .08), 0 3px 9px rgba(var(--client-shadow-rgb), .035);
     --client-border-strong: #CBD5E1;
-    --client-border-hover: #93C5FD;
+    --client-border-hover: #9b93fd;
     --client-danger-hover: #991B1B;
-    --client-accent-border: #BFDBFE;
-    --client-accent-tint: #DBEAFE;
-    --client-primary-shadow: #173EA8;
-    --client-primary-shadow-hover: #173782;
-    --client-primary-rgb: 29, 78, 216;
+    --client-accent-border: #c4bffe;
+    --client-accent-tint: #dedbfe;
+    --client-primary-shadow: #190bb4;
+    --client-primary-shadow-hover: #140990;
+    --client-primary-rgb: 32, 15, 230;
     --client-shadow-rgb: 15, 23, 42;
     --client-success-soft: #F0FDF4;
     --client-success-border: #BBF7D0;
     --client-danger-soft: #FEF2F2;
     --client-danger-border: #FECACA;
-    --client-accent-text: #1E3A8A;
-    --client-warm-accent: #D97706;
+    --client-accent-text: #160a9e;
+    --client-warm-accent: #f94720;
     --client-surface-highlight: rgba(255, 255, 255, .9);
     --client-modal-overlay: rgba(15, 23, 42, .48);
     background-color: var(--color-page);
     color: var(--color-ink);
 }
-
-
-
-/* One shared dashboard header across every client page. */
-html body.dashboard-body header.site-header {
-    position: sticky;
-    inset-block-start: 0;
-    z-index: 100;
-    background-color: var(--color-surface);
-    border-block-end: 1px solid var(--color-border);
-    box-shadow: 0 1px 2px rgba(var(--client-shadow-rgb), .025), 0 8px 22px rgba(var(--client-shadow-rgb), .045);
-    backdrop-filter: none;
-    -webkit-backdrop-filter: none;
-}
-
-html body.dashboard-body header.site-header .site-header__inner {
-    display: flex;
-    width: min(calc(100% - 56px), 1320px);
-    min-height: 82px;
-    align-items: center;
-    justify-content: space-between;
-    gap: 26px;
-    margin-inline: auto;
-    padding-block: 13px;
-}
-
-html body.dashboard-body header.site-header .wordmark {
-    flex: 0 0 auto;
-    color: var(--color-ink);
-    font-family: var(--font-body);
-    font-size: 1.42rem;
-    font-weight: 700;
-    letter-spacing: -.07em;
-    line-height: 1;
-    text-decoration: none;
-}
-
-html body.dashboard-body header.site-header .wordmark__period { color: var(--client-warm-accent); }
-
-html body.dashboard-body header.site-header .dashboard-nav {
-    display: flex;
-    flex: 0 1 auto;
-    align-items: center;
-    justify-content: center;
-    gap: 3px;
-    min-width: 0;
-    margin-inline: auto;
-    padding: 5px;
-    border: 1px solid var(--color-border);
-    border-radius: 9px;
-    background-color: var(--color-page);
-    box-shadow: inset 0 1px 0 var(--client-surface-highlight);
-}
-
-html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link {
-    display: inline-flex;
-    min-height: 42px;
-    align-items: center;
-    justify-content: center;
-    padding: 0 14px;
-    border: 0;
-    border-radius: 7px;
-    background-color: transparent;
-    color: var(--color-ink-soft);
-    font-family: var(--font-body);
-    font-size: .9rem;
-    font-weight: 600;
-    line-height: 1.3;
-    text-decoration: none;
-    white-space: nowrap;
-    transition: color 160ms ease, background-color 160ms ease;
-}
-
-html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link { position: relative; }
-
-/* Amber underline: the same hover cue used on the public homepage navigation. */
-html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link::after {
-    position: absolute;
-    inset-inline: 14px;
-    inset-block-end: 5px;
-    height: 2px;
-    border-radius: 2px;
-    background-color: var(--client-warm-accent);
-    content: "";
-    opacity: 0;
-    transition: opacity 160ms ease;
-}
-
-html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link:hover,
-html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link:focus-visible,
-html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link[aria-current="page"] {
-    background-color: var(--color-accent-soft);
-    color: var(--color-accent);
-}
-
-html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link:hover::after,
-html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link:focus-visible::after,
-html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link[aria-current="page"]::after {
-    opacity: 1;
-}
-
-html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link:focus-visible,
-html body.dashboard-body header.site-header .wordmark:focus-visible,
-html body.dashboard-body header.site-header .site-header__actions .button:focus-visible {
-    outline: 3px solid rgba(var(--client-primary-rgb), .32);
-    outline-offset: 3px;
-}
-
-html body.dashboard-body header.site-header .site-header__actions {
-    display: flex;
-    flex: 0 0 auto;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 12px;
-    margin-inline-start: 0;
-}
-
-html body.dashboard-body header.site-header .dashboard-role {
-    display: inline-flex;
-    min-height: 36px;
-    align-items: center;
-    padding: 0 14px;
-    border: 1px solid var(--color-border);
-    border-radius: 999px;
-    background-color: var(--color-surface);
-    color: var(--color-ink-soft);
-    font-family: var(--font-body);
-    font-size: .8rem;
-    font-weight: 600;
-    white-space: nowrap;
-}
-
-html body.dashboard-body header.site-header .site-header__actions form { margin: 0; }
 
 /* Shared buttons and clear hover/focus states. */
 body.dashboard-body :is(.button--dark, .button--primary, .primary-button, .action-button--primary, .edit-button--primary, .status-dialog-button--primary, .project-card-actions .button--primary) {
@@ -310,42 +177,17 @@ body.dashboard-body .wn-banner { border-color: var(--client-success-border); bac
 body.dashboard-body :is(.wn-banner--error, .field-error, .form-message--error, .proposals-message--error, .state-card--error) { border-color: var(--client-danger-border); background-color: var(--client-danger-soft); color: var(--color-danger); }
 
 @media (max-width: 900px) {
-    html body.dashboard-body header.site-header .site-header__inner { width: min(calc(100% - 36px), 1320px); min-height: 72px; flex-wrap: wrap; gap: 8px 16px; padding-block: 10px; }
-    html body.dashboard-body header.site-header nav.dashboard-nav { order: 3; flex: 1 0 100%; justify-content: flex-start; overflow-x: auto; }
-    html body.dashboard-body header.site-header .site-header__actions { margin-inline-start: auto; }
     body.dashboard-body :is(.dashboard-page, .create-project-main, .edit-project-container, .freelancer-profile-page, .details-page, .proposals-page, .workspace-container) { width: min(calc(100% - 36px), 1180px); }
 }
 
 @media (max-width: 650px) {
-    html body.dashboard-body header.site-header .site-header__inner { width: min(calc(100% - 28px), 1320px); gap: 8px 12px; }
-    html body.dashboard-body header.site-header .wordmark { font-size: 1.28rem; }
-    html body.dashboard-body header.site-header .dashboard-nav { gap: 2px; width: 100%; }
-    html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link { min-height: 38px; padding-inline: 10px; font-size: .82rem; }
-    html body.dashboard-body header.site-header .dashboard-role { display: none; }
     body.dashboard-body :is(.dashboard-page, .create-project-main, .edit-project-container, .freelancer-profile-page, .details-page, .proposals-page, .workspace-container) { width: min(calc(100% - 28px), 1180px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-    html body.dashboard-body header.site-header nav.dashboard-nav > a.site-nav__link::after { transition: none; }
     body.dashboard-body :is(.button--dark, .button--primary, .primary-button, .action-button--primary, .edit-button--primary, .project-card, .proposal-card, .talent-directory-card) { transition: none; }
     body.dashboard-body :is(.project-card, .proposal-card, .talent-directory-card):hover,
     body.dashboard-body :is(.button--dark, .button--primary, .primary-button, .action-button--primary, .edit-button--primary):hover { transform: none; }
-}
-/* Header action and proposal/workspace primary actions share the homepage button treatment. */
-html body.dashboard-body header.site-header .site-header__actions .button {
-    border: 1px solid var(--color-accent);
-    border-radius: 8px;
-    background-color: var(--color-accent);
-    color: var(--color-surface);
-    box-shadow: 0 3px 0 var(--client-primary-shadow), 0 7px 16px rgba(var(--client-primary-rgb), .16);
-}
-
-html body.dashboard-body header.site-header .site-header__actions .button:hover:not(:disabled) {
-    border-color: var(--color-accent-hover);
-    background-color: var(--color-accent-hover);
-    color: var(--color-surface);
-    box-shadow: 0 2px 0 var(--client-primary-shadow-hover), 0 9px 18px rgba(var(--client-primary-rgb), .19);
-    transform: translateY(-1px);
 }
 
 body.dashboard-body :is(.accept-proposal-button, .review-button:not(.review-button--secondary):not(.review-button--revision):not(.review-button--cancel), .review-button--approve) {
@@ -620,56 +462,5 @@ body.dashboard-body.create-project-page .project-posting-guide__note p { margin:
     body.dashboard-body.create-project-page .project-form-actions .button { width: 100%; box-sizing: border-box; }
     body.dashboard-body.create-project-page .project-form-note { text-align: left; }
 }
-/* One identical header layout across client pages. */
-html body.dashboard-body:is(.client-dashboard, .freelancer-dashboard, .create-project-page) header.site-header .site-header__inner {
-    display: grid;
-    grid-template-columns: max-content minmax(0, 1fr) max-content;
-    column-gap: 26px;
-}
-html body.dashboard-body:is(.client-dashboard, .freelancer-dashboard, .create-project-page) header.site-header nav.dashboard-nav {
-    display: flex;
-    width: 100%;
-    min-width: 0;
-    margin-inline: 0;
-    box-sizing: border-box;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-}
-html body.dashboard-body:is(.client-dashboard, .freelancer-dashboard, .create-project-page) header.site-header .site-header__actions {
-    display: flex;
-    margin: 0;
-    gap: 12px;
-}
 @media (max-width: 900px) {
-    html body.dashboard-body:is(.client-dashboard, .freelancer-dashboard, .create-project-page) header.site-header .site-header__inner {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: space-between;
-        column-gap: 16px;
-    }
-    html body.dashboard-body:is(.client-dashboard, .freelancer-dashboard, .create-project-page) header.site-header nav.dashboard-nav {
-        order: 3;
-        width: 100%;
-        flex: 1 0 100%;
-        justify-content: flex-start;
-        gap: 8px;
-    }
-    html body.dashboard-body:is(.client-dashboard, .freelancer-dashboard, .create-project-page) header.site-header .site-header__actions {
-        margin-inline-start: auto;
-    }
-}
-/* Client profile action replaces the former header logout control. */
-html body.dashboard-body header.site-header .site-header__actions a.profile-entry-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    min-width: 104px;
-    text-decoration: none;
-}
-html body.dashboard-body header.site-header .site-header__actions .profile-entry-button svg {
-    width: 18px;
-    height: 18px;
-    flex: 0 0 18px;
 }

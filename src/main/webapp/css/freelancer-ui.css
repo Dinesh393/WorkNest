@@ -151,7 +151,7 @@ html body.dashboard-body.freelancer-dashboard :is(.work-project-card__badge, .wo
 html body.dashboard-body.freelancer-dashboard :is(.work-project-card__divider, .workspace-update-history, .workspace-delivery-history) { border-color: var(--color-border); }
 html body.dashboard-body.freelancer-dashboard .workspace-delivery-status--approved { background: #E8F5EE; color: #17633A; }
 html body.dashboard-body.freelancer-dashboard .workspace-delivery-status--submitted { background: var(--color-primary-soft); color: var(--color-primary); }
-html body.dashboard-body.freelancer-dashboard .workspace-delivery-status--revision { background: #FFF4D6; color: #805400; }
+html body.dashboard-body.freelancer-dashboard .workspace-delivery-status--revision { background: #FFF4D6; color: #ff431a; }
 html body.dashboard-body.freelancer-dashboard .invitation-card__actions .accept-invitation { border-color: var(--color-primary); background: var(--color-primary); color: var(--color-on-accent); }
 html body.dashboard-body.freelancer-dashboard .invitation-card__actions .accept-invitation:hover:not(:disabled) { border-color: var(--color-primary-hover); background: var(--color-primary-hover); color: var(--color-on-accent); }
 html body.dashboard-body.freelancer-dashboard .invitation-card__actions button:not(.accept-invitation) { border-color: var(--color-border); background: var(--color-surface); color: var(--color-ink); }

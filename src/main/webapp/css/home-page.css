@@ -1,10 +1,10 @@
 body.public-home {
-    --home-primary: #1D4ED8;
-    --home-primary-hover: #1E40AF;
-    --home-primary-soft: #EFF6FF;
-    --home-secondary: #1D4ED8;
-    --home-accent: #D97706;
-    --home-accent-hover: #B45309;
+    --home-primary: #200fe6;
+    --home-primary-hover: #1b0cc1;
+    --home-primary-soft: #f0efff;
+    --home-secondary: #200fe6;
+    --home-accent: #f94720;
+    --home-accent-hover: #f44a24;
     --home-accent-soft: #FEF3C7;
     --home-page: #F8FAFC;
     --home-surface: #FFFFFF;

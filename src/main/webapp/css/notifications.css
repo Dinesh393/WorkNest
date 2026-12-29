@@ -24,9 +24,9 @@
 
 .notification-toggle:hover,
 .notification-toggle[aria-expanded="true"] {
-    border-color: var(--client-accent-border, #BFDBFE);
-    background: var(--color-accent-soft, #EFF6FF);
-    color: var(--color-accent, #1D4ED8);
+    border-color: var(--client-accent-border, #c4bffe);
+    background: var(--color-accent-soft, #f0efff);
+    color: var(--color-accent, #200fe6);
 }
 
 .notification-toggle:focus-visible,
@@ -50,7 +50,7 @@ button.notification-state:focus-visible {
     padding: 0 4px;
     border: 2px solid var(--color-surface, #FFFFFF);
     border-radius: 999px;
-    background: var(--color-accent, #1D4ED8);
+    background: var(--color-accent, #200fe6);
     color: #FFFFFF;
     font-size: 10px;
     font-weight: 700;
@@ -101,7 +101,7 @@ button.notification-state:focus-visible {
     border: 1px solid transparent;
     border-radius: 7px;
     background: transparent;
-    color: var(--color-accent, #1D4ED8);
+    color: var(--color-accent, #200fe6);
     font: inherit;
     font-size: .78rem;
     font-weight: 650;
@@ -110,8 +110,8 @@ button.notification-state:focus-visible {
 }
 
 .notification-mark-all:hover:not(:disabled) {
-    border-color: var(--client-accent-border, #BFDBFE);
-    background: var(--color-accent-soft, #EFF6FF);
+    border-color: var(--client-accent-border, #c4bffe);
+    background: var(--color-accent-soft, #f0efff);
 }
 .notification-mark-all:disabled { opacity: .6; cursor: wait; }
 .notification-mark-all[hidden] { display: none; }
@@ -138,8 +138,8 @@ button.notification-state:focus-visible {
 
 .notification-link:last-child { border-bottom: 0; }
 .notification-link:hover { background: var(--color-surface-muted, #F8FAFC); }
-.notification-link--unread { background: var(--color-accent-soft, #EFF6FF); }
-.notification-link--unread:hover { background: #E7F0FF; }
+.notification-link--unread { background: var(--color-accent-soft, #f0efff); }
+.notification-link--unread:hover { background: #e9e7ff; }
 
 .notification-dot {
     width: 8px;
@@ -149,7 +149,7 @@ button.notification-state:focus-visible {
     background: transparent;
 }
 
-.notification-link--unread .notification-dot { background: var(--color-accent, #1D4ED8); }
+.notification-link--unread .notification-dot { background: var(--color-accent, #200fe6); }
 .notification-copy { min-width: 0; }
 .notification-item-title {
     display: block;

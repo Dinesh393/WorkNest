@@ -71,7 +71,7 @@
   const originalFetch = window.fetch.bind(window);
   const navigationProgress = document.createElement("div");
   navigationProgress.setAttribute("aria-hidden", "true");
-  navigationProgress.style.cssText = "position:fixed;top:0;left:0;width:100%;height:3px;z-index:2147483647;pointer-events:none;background:var(--primary,var(--color-primary,var(--wn-purple,#1D4ED8)));transform:scaleX(0);transform-origin:left;opacity:0;transition:transform 180ms ease,opacity 180ms ease";
+  navigationProgress.style.cssText = "position:fixed;top:0;left:0;width:100%;height:3px;z-index:2147483647;pointer-events:none;background:var(--primary,var(--color-primary,var(--wn-purple,#200fe6)));transform:scaleX(0);transform-origin:left;opacity:0;transition:transform 180ms ease,opacity 180ms ease";
   document.documentElement.appendChild(navigationProgress);
   document.addEventListener("click", event => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey

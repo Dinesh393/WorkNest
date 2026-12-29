@@ -12,10 +12,10 @@
   --pro-border: #E2E8F0;
   --pro-border-strong: #CBD5E1;
   --pro-canvas: #F8FAFC;
-  --pro-primary: #2563EB;
-  --pro-primary-hover: #1D4ED8;
-  --pro-primary-soft: #EFF6FF;
-  --pro-ring: 0 0 0 3px rgba(37, 99, 235, .22);
+  --pro-primary: #301ff1;
+  --pro-primary-hover: #200fe6;
+  --pro-primary-soft: #f0efff;
+  --pro-ring: 0 0 0 3px rgba(48, 31, 241, .22);
   --pro-shadow-xs: 0 1px 2px rgba(15, 23, 42, .05);
   --pro-shadow-sm: 0 1px 3px rgba(15, 23, 42, .06), 0 1px 2px rgba(15, 23, 42, .04);
   --pro-shadow-md: 0 8px 24px -6px rgba(15, 23, 42, .10), 0 2px 6px rgba(15, 23, 42, .04);
@@ -30,7 +30,7 @@ body.dashboard-body, body.public-home, body.auth-body {
   --color-border: var(--pro-border);
   --client-primary-shadow: transparent;
   --client-primary-shadow-hover: transparent;
-  --client-primary-rgb: 37, 99, 235;
+  --client-primary-rgb: 48, 31, 241;
   --home-primary: var(--pro-primary);
   --home-primary-hover: var(--pro-primary-hover);
   --auth-button-shadow: transparent;
@@ -59,7 +59,7 @@ h1 { letter-spacing: -.03em; line-height: 1.12; }
 h1 em, h2 em, .public-home em { font-style: normal; }
 .public-home h1 em { color: var(--pro-primary); }
 p { color: var(--pro-ink-soft); }
-::selection { background: #DBEAFE; color: var(--pro-ink); }
+::selection { background: #dedbfe; color: var(--pro-ink); }
 :focus-visible { outline: 2px solid var(--pro-primary); outline-offset: 3px; border-radius: 6px; }
 /* Header */
 html body header.site-header {
@@ -97,13 +97,13 @@ html body.dashboard-body :is(.button--dark, .button--primary, .primary-button, .
   background: var(--pro-primary);
   border-color: var(--pro-primary);
   color: #fff;
-  box-shadow: 0 1px 2px rgba(37, 99, 235, .30), inset 0 1px 0 rgba(255, 255, 255, .14) !important;
+  box-shadow: 0 1px 2px rgba(48, 31, 241, .30), inset 0 1px 0 rgba(255, 255, 255, .14) !important;
 }
 html body :is(.button--dark, .button--primary, .button--green, .primary-button, .action-button--primary, .edit-button--primary, .status-dialog-button--primary, .accept-proposal-button, .review-button--approve):hover,
 html body header.site-header .site-header__actions .button:hover {
   background: var(--pro-primary-hover);
   border-color: var(--pro-primary-hover);
-  box-shadow: 0 6px 16px -4px rgba(37, 99, 235, .38), inset 0 1px 0 rgba(255, 255, 255, .14) !important;
+  box-shadow: 0 6px 16px -4px rgba(48, 31, 241, .38), inset 0 1px 0 rgba(255, 255, 255, .14) !important;
   transform: translateY(-1px);
 }
 html body :is(.button, .action-button, .primary-button, .review-button):active { transform: translateY(0); box-shadow: var(--pro-shadow-xs) !important; }
@@ -155,7 +155,7 @@ input[type="checkbox"], input[type="radio"] { accent-color: var(--pro-primary); 
 }
 .filter-tab:hover, .ws-tab:hover { border-color: var(--pro-border-strong); background: #F8FAFC; }
 .filter-tab.is-active, .filter-tab[aria-selected="true"], .filter-tab[aria-pressed="true"] {
-  background: var(--pro-primary-soft); border-color: #BFDBFE; color: var(--pro-primary-hover);
+  background: var(--pro-primary-soft); border-color: #c4bffe; color: var(--pro-primary-hover);
 }
 .filter-tab__count { background: #F1F5F9; border-radius: 999px; font-variant-numeric: tabular-nums; }
 :is([class*="badge"], [class*="status"], [class*="chip"], [class*="skill-tag"], [class*="pill"]):not(.workspace-status-wrap) {
@@ -191,10 +191,10 @@ body.public-home h1 { font-size: clamp(2.5rem, 5vw, 4.25rem) !important; line-he
 body.public-home :is(.button, .site-header__actions .button, .home-hero .button, a.button),
 body.auth-body :is(.button, button[type="submit"]) {
   border-radius: var(--pro-radius-sm) !important;
-  box-shadow: 0 1px 2px rgba(37, 99, 235, .30), inset 0 1px 0 rgba(255, 255, 255, .14) !important;
+  box-shadow: 0 1px 2px rgba(48, 31, 241, .30), inset 0 1px 0 rgba(255, 255, 255, .14) !important;
 }
 body.public-home :is(.button, a.button):hover, body.auth-body :is(.button, button[type="submit"]):hover {
-  box-shadow: 0 8px 18px -6px rgba(37, 99, 235, .45), inset 0 1px 0 rgba(255, 255, 255, .14) !important;
+  box-shadow: 0 8px 18px -6px rgba(48, 31, 241, .45), inset 0 1px 0 rgba(255, 255, 255, .14) !important;
   transform: translateY(-1px);
 }
 body.auth-body h1 > *, body.auth-body h1 span, body.auth-body h1 em { font-weight: 600 !important; font-style: normal; }
