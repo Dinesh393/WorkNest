@@ -1,19 +1,19 @@
 /* Blue palette used by the public home, login, and registration pages. */
 body {
-    --primary: #1D4ED8;
-    --primary-hover: #1D4ED8;
-    --primary-soft: #EFF6FF;
-    --accent: #1D4ED8;
-    --accent-soft: #EFF6FF;
-    --bg: #EFF6FF;
-    --surface: #FFFFFF;
-    --text: #1D4ED8;
-    --text-muted: #1D4ED8;
-    --border: #EFF6FF;
-    --success: #1D4ED8;
-    --warning: #1D4ED8;
-    --danger: #1D4ED8;
-    --overlay: #EFF6FF;
+    --primary: #3012e3;
+    --primary-hover: #3012e3;
+    --primary-soft: #151829;
+    --accent: #3012e3;
+    --accent-soft: #151829;
+    --bg: #151829;
+    --surface: #131625;
+    --text: #848ec4;
+    --text-muted: #848ec4;
+    --border: #272d4e;
+    --success: #3012e3;
+    --warning: #3012e3;
+    --danger: #3012e3;
+    --overlay: #151829;
 }
 
 body.auth-body .site-header,
@@ -87,12 +87,12 @@ body.auth-body :is(button, input, textarea, select):disabled {
 }
 
 html.auth-document {
-    background-color: #FFFFFF;
+    background-color: #131625;
 }
 
 body.auth-body .site-header {
     inset-block-start: 0;
-    background-color: #FFFFFF;
+    background-color: #131625;
 }
 
 body.auth-body .site-header .wordmark:hover,

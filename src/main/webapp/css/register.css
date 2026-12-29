@@ -1,32 +1,32 @@
 .auth-document {
-    --auth-canvas: #FFFFFF;
+    --auth-canvas: #131625;
     background-color: var(--auth-canvas);
 }
 
 .auth-body {
-    --color-page: #F8FAFC;
+    --color-page: #141728;
     --color-surface: var(--auth-canvas);
-    --color-surface-muted: #F1F5F9;
-    --color-ink: #0F172A;
-    --color-ink-soft: #64748B;
-    --color-ink-muted: #64748B;
-    --color-accent: #1D4ED8;
-    --color-accent-hover: #1E40AF;
-    --color-accent-soft: #EFF6FF;
-    --color-border: #E2E8F0;
-    --color-focus: #1D4ED8;
-    --color-on-accent: #FFFFFF;
+    --color-surface-muted: #15182a;
+    --color-ink: #d0d4e8;
+    --color-ink-soft: #8690c5;
+    --color-ink-muted: #8690c5;
+    --color-accent: #3012e3;
+    --color-accent-hover: #2d11d4;
+    --color-accent-soft: #151829;
+    --color-border: #2b3155;
+    --color-focus: #3012e3;
+    --color-on-accent: #131625;
     --auth-accent: #D97706;
     --auth-accent-hover: #B45309;
-    --auth-secondary: #1D4ED8;
+    --auth-secondary: #3012e3;
     --auth-intro-muted: #DBEAFE;
-    --auth-intro-highlight: #FFFFFF;
-    --auth-border-hover: #93C5FD;
-    --auth-input-surface: #F8FAFC;
+    --auth-intro-highlight: #131625;
+    --auth-border-hover: #323a64;
+    --auth-input-surface: #141728;
     --auth-placeholder: #64748B;
-    --auth-error-border: #FECACA;
-    --auth-error-surface: #FEF2F2;
-    --auth-error-ink: #B91C1C;
+    --auth-error-border: #5c2727;
+    --auth-error-surface: #141729;
+    --auth-error-ink: #ec8383;
     --auth-error-rgb: 185, 28, 28;
     --auth-shadow-rgb: 15, 23, 42;
     --auth-focus-rgb: 29, 78, 216;
@@ -117,7 +117,7 @@
 .auth-body .site-header .auth-header-cta.button--quiet:hover {
     border-color: var(--color-accent);
     background: var(--color-accent-soft);
-    color: var(--color-accent);
+    color: var(--wn-accent-text);
 }
 
 .auth-body .site-header a:focus-visible,
@@ -234,7 +234,7 @@
 }
 
 .auth-panel__eyebrow {
-    color: var(--color-accent);
+    color: var(--wn-accent-text);
     font-size: .75rem;
     font-weight: 700;
     letter-spacing: .09em;
@@ -488,13 +488,13 @@
 }
 
 .auth-switch a {
-    color: var(--color-accent);
+    color: var(--wn-accent-text);
     font-weight: 700;
     text-underline-offset: 3px;
 }
 
 .auth-switch a:hover {
-    color: var(--color-accent-hover);
+    color: var(--wn-accent-text);
 }
 
 .auth-footer {

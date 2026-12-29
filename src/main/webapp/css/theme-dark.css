@@ -1,0 +1,15 @@
+/* WorkNest dark theme: loaded last */
+:root{color-scheme:dark;
+--color-page:#0b0e1a;--color-surface:#141829;--color-surface-muted:#1c2138;--color-border:#2b3152;
+--color-ink:#eceefa;--color-ink-soft:#cdd1ea;--color-ink-muted:#a3a9c9;
+--color-accent:#6455e8;--color-accent-hover:#5646d6;--color-accent-soft:#232048;--color-on-accent:#fff;
+--color-focus:#3ee6c4;--wn-accent-text:#b0a5ff;}
+body{background:radial-gradient(60rem 30rem at 85% -5%,rgba(100,85,232,.28),transparent 70%),radial-gradient(45rem 28rem at -10% 10%,rgba(62,230,196,.10),transparent 70%),#0b0e1a;color:var(--color-ink);}
+input,select,textarea{background-color:#10142400;color:var(--color-ink);border-color:#39406a;}
+select option{background:#141829;}
+input::placeholder,textarea::placeholder{color:#7f86ab;}
+:focus-visible{outline:2px solid #3ee6c4;outline-offset:2px;}
+::selection{background:#6455e8;color:#fff;}
+*{scrollbar-color:#3a4170 #0b0e1a;}
+[class*="primary"]:is(a,button),button[type="submit"]{background-image:linear-gradient(135deg,#6455e8,#8b4ddb);color:#fff;border-color:transparent;box-shadow:0 8px 24px -10px rgba(120,90,240,.8);}
+[class*="primary"]:is(a,button):hover,button[type="submit"]:hover{filter:brightness(1.12);}

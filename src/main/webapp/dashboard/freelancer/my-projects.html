@@ -17,15 +17,15 @@
             color-scheme: light;
         }
         body.dashboard-body {
-            background: #F8FAFC;
-            color: #0F172A;
+            background: #141728;
+            color: #d0d4e8;
         }
         /* Shared Freelancer Dashboard header: keep navigation identical on every freelancer page. */
         .site-header {
             position: sticky;
             top: 0;
             z-index: 50;
-            background: rgba(248, 247, 242, .94);
+            background: rgba(21, 24, 42, 0.94);
             border-bottom: 1px solid var(--wn-border);
             backdrop-filter: blur(14px);
             -webkit-backdrop-filter: blur(14px);
@@ -58,14 +58,14 @@
         }
         .dashboard-nav .site-nav__link:hover,
         .dashboard-nav .site-nav__link:focus-visible {
-            color: var(--wn-purple);
+            color: var(--wn-accent-text);
             background: var(--wn-purple-soft);
         }
         .dashboard-nav .site-nav__link:focus-visible,
         .dashboard-mobile-nav a:focus-visible,
         .freelancer-active-project a:focus-visible,
         .freelancer-active-project--clickable:focus-visible {
-            outline: 3px solid rgba(29,78,216, .35);
+            outline: 3px solid rgba(48, 18, 227, 0.35);
             outline-offset: 3px;
         }
         .site-header__actions {
@@ -117,7 +117,7 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            color: #1D4ED8;
+            color: #848ec4;
             font-weight: 650;
             text-decoration: none;
         }
@@ -131,14 +131,14 @@
         }
         .workspace-hero .eyebrow {
             margin: 0 0 10px;
-            color: #1D4ED8;
+            color: #848ec4;
             font-size: .76rem;
             font-weight: 750;
             letter-spacing: .12em;
         }
         .workspace-hero h1 {
             margin: 0;
-            color: #0F172A;
+            color: #d0d4e8;
             font-size: clamp(2rem, 4vw, 2.7rem);
             line-height: 1.12;
             letter-spacing: -.045em;
@@ -146,7 +146,7 @@
         .workspace-hero .dashboard-description {
             max-width: 680px;
             margin: 14px 0 0;
-            color: #64748B;
+            color: #8690c5;
             line-height: 1.75;
         }
         .workspace-message {
@@ -155,13 +155,13 @@
             gap: 10px;
             min-height: 24px;
             margin: 26px 0 0;
-            color: #334155;
+            color: #b0b6d9;
             line-height: 1.6;
         }
         .workspace-message--error,
         .workspace-update-message--error,
         .workspace-delivery-message--error {
-            color: #B91C1C;
+            color: #ec8383;
         }
         .workspace-list {
             display: grid;
@@ -172,14 +172,14 @@
             min-width: 0;
             padding: clamp(20px, 3vw, 30px);
             overflow: hidden;
-            background: #FFFFFF;
-            border: 1px solid #E2E8F0;
+            background: #131625;
+            border: 1px solid #2b3155;
             border-radius: 20px;
             box-shadow: 0 8px 28px rgb(36 39 31 / 4%);
             transition: border-color .18s ease, box-shadow .18s ease;
         }
         .workspace-card:hover {
-            border-color: #BFDBFE;
+            border-color: #2d345a;
             box-shadow: 0 12px 32px rgb(36 39 31 / 7%);
         }
         .workspace-card__header {
@@ -191,18 +191,18 @@
         }
         .workspace-card h2 {
             margin: 0 0 7px;
-            color: #0F172A;
+            color: #d0d4e8;
             font-size: clamp(1.2rem, 2.5vw, 1.45rem);
             line-height: 1.35;
             overflow-wrap: anywhere;
         }
         .workspace-muted {
-            color: #64748B;
+            color: #8690c5;
             line-height: 1.7;
         }
         .workspace-card__id {
             margin: 0;
-            color: #64748B;
+            color: #8690c5;
             font-size: .84rem;
         }
         .workspace-status {
@@ -210,10 +210,10 @@
             align-items: center;
             gap: 7px;
             padding: 7px 12px;
-            border: 1px solid #F0DCA9;
+            border: 1px solid #67572c;
             border-radius: 999px;
-            background: #FEF3C7;
-            color: #805300;
+            background: #352f17;
+            color: #f1c97e;
             font-size: .76rem;
             font-weight: 750;
             letter-spacing: .025em;
@@ -227,18 +227,18 @@
             content: "";
         }
         .workspace-status--completed {
-            border-color: #C8D8F8;
-            background: #EDF3FF;
-            color: #254EA8;
+            border-color: #2d3359;
+            background: #151829;
+            color: #949dcb;
         }
         .workspace-status--cancelled {
-            border-color: #F1CCCC;
-            background: #FEF2F2;
-            color: #9A2828;
+            border-color: #5e2828;
+            background: #141729;
+            color: #e28e8e;
         }
         .workspace-description {
             margin: 22px 0 0;
-            color: #334155;
+            color: #b0b6d9;
             white-space: pre-wrap;
             overflow-wrap: anywhere;
             line-height: 1.75;
@@ -252,27 +252,27 @@
         .workspace-detail {
             min-width: 0;
             padding: 15px 16px;
-            border: 1px solid #F8FAFC;
+            border: 1px solid #272c4d;
             border-radius: 13px;
-            background: #F8FAFC;
+            background: #141728;
             overflow-wrap: anywhere;
         }
         .workspace-detail__label {
             display: block;
             margin-bottom: 7px;
-            color: #64748B;
+            color: #8690c5;
             font-size: .78rem;
             font-weight: 600;
         }
         .workspace-detail__value {
-            color: #1D4ED8;
+            color: #848ec4;
             font-size: .96rem;
             font-weight: 700;
             line-height: 1.5;
         }
         .workspace-section-label {
             margin: 22px 0 7px;
-            color: #0F172A;
+            color: #d0d4e8;
             font-size: .88rem;
             font-weight: 750;
         }
@@ -297,12 +297,12 @@
         .workspace-delivery {
             margin-top: 28px;
             padding-top: 24px;
-            border-top: 1px solid #E2E8F0;
+            border-top: 1px solid #2b3155;
         }
         .workspace-updates h3,
         .workspace-delivery h3 {
             margin: 0 0 8px;
-            color: #1D4ED8;
+            color: #848ec4;
             font-size: 1.12rem;
             letter-spacing: -.015em;
         }
@@ -316,7 +316,7 @@
         .workspace-delivery-form label {
             display: grid;
             gap: 8px;
-            color: #0F172A;
+            color: #d0d4e8;
             font-size: .9rem;
             font-weight: 650;
             line-height: 1.5;
@@ -327,10 +327,10 @@
             width: 100%;
             box-sizing: border-box;
             padding: 13px 14px;
-            border: 1px solid #E2E8F0;
+            border: 1px solid #2b3155;
             border-radius: 11px;
-            background: #FFFFFF;
-            color: #0F172A;
+            background: #131625;
+            color: #d0d4e8;
             font: inherit;
             font-size: .92rem;
             font-weight: 400;
@@ -345,7 +345,7 @@
         .workspace-delivery-form textarea:focus,
         .workspace-delivery-form input[type="url"]:focus {
             outline: none;
-            border-color: #1D4ED8;
+            border-color: #3012e3;
             box-shadow: 0 0 0 3px rgb(80 64 216 / 13%);
         }
         .workspace-update-form button,
@@ -363,41 +363,41 @@
         .workspace-delivery-item {
             min-width: 0;
             padding: 16px;
-            border: 1px solid #F8FAFC;
+            border: 1px solid #272c4d;
             border-radius: 13px;
-            background: #F8FAFC;
+            background: #141728;
             overflow-wrap: anywhere;
         }
         .workspace-update-item p,
         .workspace-delivery-item p {
             margin: 8px 0;
-            color: #334155;
+            color: #b0b6d9;
             white-space: pre-wrap;
             overflow-wrap: anywhere;
             line-height: 1.65;
         }
         .workspace-update-date {
-            color: #64748B;
+            color: #8690c5;
             font-size: .8rem;
         }
         .workspace-update-message,
         .workspace-delivery-message {
             margin: 12px 0 0;
-            color: #64748B;
+            color: #8690c5;
             font-size: .9rem;
             line-height: 1.65;
         }
         .workspace-update-message--success,
         .workspace-delivery-message--success {
-            color: #216E39;
+            color: #91dea9;
         }
         .workspace-delivery-status {
             display: inline-flex;
             padding: 6px 10px;
-            border: 1px solid #EFF6FF;
+            border: 1px solid #272d4e;
             border-radius: 999px;
-            background: #EFF6FF;
-            color: #1D4ED8;
+            background: #151829;
+            color: #848ec4;
             font-size: .75rem;
             font-weight: 750;
             letter-spacing: .02em;
@@ -405,20 +405,20 @@
         .workspace-delivery-link {
             display: inline-block;
             margin-top: 8px;
-            color: #1D4ED8;
+            color: #848ec4;
             font-weight: 650;
             overflow-wrap: anywhere;
         }
         .workspace-delivery-feedback {
             margin-top: 14px;
             padding: 14px 16px;
-            border-left: 3px solid #1D4ED8;
+            border-left: 3px solid #3012e3;
             border-radius: 8px;
-            background: #EFF6FF;
+            background: #151829;
         }
         .workspace-delivery-feedback p {
             margin-bottom: 0;
-            color: #1E40AF;
+            color: #949dcb;
             white-space: pre-wrap;
             overflow-wrap: anywhere;
         }
@@ -428,25 +428,25 @@
         }
         a:focus-visible,
         button:focus-visible {
-            outline: 3px solid rgb(80 64 216 / 35%);
+            outline: 3px solid rgba(70, 42, 238, 0.35);
             outline-offset: 3px;
         }
         .workspace-empty {
             padding: 34px 24px;
-            border: 1px dashed #CBD5E1;
+            border: 1px dashed #2f365e;
             border-radius: 18px;
-            background: rgb(255 255 255 / 65%);
+            background: rgba(19, 22, 37, 0.65);
             text-align: center;
         }
         .workspace-empty strong {
             display: block;
             margin-bottom: 7px;
-            color: #1D4ED8;
+            color: #848ec4;
         }
         .workspace-empty p {
             max-width: 520px;
             margin: 0 auto;
-            color: #64748B;
+            color: #8690c5;
             line-height: 1.7;
         }
         @media (max-width: 760px) {
@@ -502,6 +502,7 @@
     <link rel="stylesheet" href="../../css/marketplace-refresh.css">
     <link rel="stylesheet" href="../../css/client-dashboard-refresh.css?v=20261103-hover">
     <link rel="stylesheet" href="../../css/freelancer-ui.css?v=20261103-hover">
+<link rel="stylesheet" href="../../css/theme-dark.css">
 </head>
 <body class="dashboard-body freelancer-dashboard">
 <header class="site-header">

@@ -85,7 +85,7 @@
 .settings-nav__item[aria-current="page"] {
     border-color: var(--client-accent-border);
     background: var(--color-accent-soft);
-    color: var(--color-accent);
+    color: var(--wn-accent-text);
 }
 
 .settings-nav__item--danger { color: var(--color-danger); }
@@ -197,8 +197,8 @@
 .settings-fact strong { display: block; color: var(--color-ink); font-size: .98rem; font-weight: 650; overflow-wrap: anywhere; }
 
 .settings-inline-links { display: flex; flex-wrap: wrap; gap: 10px 18px; }
-.settings-inline-links a { color: var(--color-accent); font-weight: 650; text-underline-offset: 3px; }
-.settings-inline-links a:hover { color: var(--color-accent-hover); }
+.settings-inline-links a { color: var(--wn-accent-text); font-weight: 650; text-underline-offset: 3px; }
+.settings-inline-links a:hover { color: var(--wn-accent-text); }
 
 .settings-delete-box { padding: 18px; border: 1px solid var(--client-danger-border); border-radius: 10px; background: var(--client-danger-soft); }
 .settings-delete-box h3 { margin: 0 0 8px; color: var(--color-danger); font-size: 1rem; }
